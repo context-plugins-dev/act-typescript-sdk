@@ -1,0 +1,11 @@
+import * as s from "../core/validation/index.js";
+import type { EnumSchema } from "../core/validation/schema.js";
+
+export const LogicalOperator = {
+  End: "End",
+  And: "And",
+  Or: "Or",
+} as const;
+export type LogicalOperator = (typeof LogicalOperator)[keyof typeof LogicalOperator] | (string & {});
+
+export const logicalOperatorSchema: EnumSchema<LogicalOperator> = s.enumOf<LogicalOperator>(LogicalOperator);

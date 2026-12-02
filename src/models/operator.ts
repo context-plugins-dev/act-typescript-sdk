@@ -1,0 +1,45 @@
+import * as s from "../core/validation/index.js";
+import type { EnumSchema } from "../core/validation/schema.js";
+
+export const Operator = {
+  Contains: "Contains",
+  StartsWith: "StartsWith",
+  EndsWith: "EndsWith",
+  EqualTo: "EqualTo",
+  NotEqualTo: "NotEqualTo",
+  GreaterThan: "GreaterThan",
+  GreaterThanEqualTo: "GreaterThanEqualTo",
+  LessThan: "LessThan",
+  LessThanEqualTo: "LessThanEqualTo",
+  Between: "Between",
+  OnOrAfter: "OnOrAfter",
+  OnOrBefore: "OnOrBefore",
+  WithinLast: "WithinLast",
+  WithinNext: "WithinNext",
+  DoesNotContain: "DoesNotContain",
+  OlderThan: "OlderThan",
+  AfterNext: "AfterNext",
+  MonthEquals: "MonthEquals",
+  DayEquals: "DayEquals",
+  YearEquals: "YearEquals",
+  MonthNotEquals: "MonthNotEquals",
+  DayNotEquals: "DayNotEquals",
+  YearNotEquals: "YearNotEquals",
+  MonthGreaterThan: "MonthGreaterThan",
+  DayGreaterThan: "DayGreaterThan",
+  YearGreaterThan: "YearGreaterThan",
+  MonthGreaterThanEqualTo: "MonthGreaterThanEqualTo",
+  DayGreaterThanEqualTo: "DayGreaterThanEqualTo",
+  YearGreaterThanEqualTo: "YearGreaterThanEqualTo",
+  MonthLessThan: "MonthLessThan",
+  DayLessThan: "DayLessThan",
+  YearLessThan: "YearLessThan",
+  MonthLessThanEqualTo: "MonthLessThanEqualTo",
+  DayLessThanEqualTo: "DayLessThanEqualTo",
+  YearLessThanEqualTo: "YearLessThanEqualTo",
+  ContainsData: "ContainsData",
+  DoesNotContainData: "DoesNotContainData",
+} as const;
+export type Operator = (typeof Operator)[keyof typeof Operator] | (string & {});
+
+export const operatorSchema: EnumSchema<Operator> = s.enumOf<Operator>(Operator);
