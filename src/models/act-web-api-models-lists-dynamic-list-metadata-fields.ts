@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsListsDynamicListDropdown2Schema,
-  type ActWebApiModelsListsDynamicListDropdown2,
-} from "./act-web-api-models-lists-dynamic-list-dropdown2.js";
+  actWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFieldsSchema,
+  type ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFields,
+} from "./act-web-api-models-lists-dynamic-list-dropdown-act-web-api-models-lists-dynamic-list-metadata-fields.js";
 import { dataTypeSchema, type DataType } from "./data-type.js";
 
 export type ActWebApiModelsListsDynamicListMetadataFields = {
@@ -16,7 +16,7 @@ export type ActWebApiModelsListsDynamicListMetadataFields = {
   /** The criteria value will be represented by this datatype. */
   dataType?: DataType;
   /** The dropdown list that is assigned to the column. */
-  list?: ActWebApiModelsListsDynamicListDropdown2;
+  list?: ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFields;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -28,7 +28,11 @@ export const actWebApiModelsListsDynamicListMetadataFieldsSchema: Schema<ActWebA
       table: s.optional(s.string()),
       column: s.optional(s.string()),
       dataType: s.optional(s.lazy(() => dataTypeSchema)),
-      list: s.optional(s.lazy(() => actWebApiModelsListsDynamicListDropdown2Schema)),
+      list: s.optional(
+        s.lazy(() =>
+          actWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFieldsSchema,
+        ),
+      ),
     },
     { additionalProperties: s.json() },
   );

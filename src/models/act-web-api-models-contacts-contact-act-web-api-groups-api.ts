@@ -1,13 +1,13 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAddress2ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress2ActWebApiGroupsApi,
-} from "./act-web-api-models-address2-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthgSchema,
+  type ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthg,
+} from "./act-web-api-models-address-act-web-api-models-contacts-contact-variant-bhwthg.js";
 import {
-  actWebApiModelsAddress3ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress3ActWebApiGroupsApi,
-} from "./act-web-api-models-address3-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvwSchema,
+  type ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvw,
+} from "./act-web-api-models-address-act-web-api-models-contacts-contact-variant-hnjfvw.js";
 
 /**
  * The person who is designated for giving information or being a representative for an
@@ -86,7 +86,7 @@ export type ActWebApiModelsContactsContactActWebApiGroupsApi = {
   /** The anniversary of the day on which a person was born. */
   birthday?: Date;
   /** The contact's business address. */
-  businessAddress?: ActWebApiModelsAddress2ActWebApiGroupsApi;
+  businessAddress?: ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvw;
   /** The contact's business phone number. */
   businessPhone?: string;
   /** The contact's business phone number extension. */
@@ -112,7 +112,7 @@ export type ActWebApiModelsContactsContactActWebApiGroupsApi = {
   /** The contact's fax phone mask format. */
   faxMaskFormat?: string;
   /** The contact's home address. */
-  homeAddress?: ActWebApiModelsAddress3ActWebApiGroupsApi;
+  homeAddress?: ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthg;
   /** The contact's home phone number. */
   homePhone?: string;
   /** The contact's home phone extension. */
@@ -145,7 +145,7 @@ export type ActWebApiModelsContactsContactActWebApiGroupsApi = {
   quickbooksId?: string;
   /** Nylas contact Id to match record with a contact */
   nylasContactId?: string;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -191,7 +191,9 @@ export const actWebApiModelsContactsContactActWebApiGroupsApiSchema: Schema<ActW
       personalEmailAddress: s.optional(s.string()),
       website: s.optional(s.string()),
       birthday: s.optional(s.dateTime()),
-      businessAddress: s.optional(s.lazy(() => actWebApiModelsAddress2ActWebApiGroupsApiSchema)),
+      businessAddress: s.optional(
+        s.lazy(() => actWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvwSchema),
+      ),
       businessPhone: s.optional(s.string()),
       businessExtension: s.optional(s.string()),
       businessCountryCode: s.optional(s.int()),
@@ -204,7 +206,9 @@ export const actWebApiModelsContactsContactActWebApiGroupsApiSchema: Schema<ActW
       faxExtension: s.optional(s.string()),
       faxCountryCode: s.optional(s.int()),
       faxMaskFormat: s.optional(s.string()),
-      homeAddress: s.optional(s.lazy(() => actWebApiModelsAddress3ActWebApiGroupsApiSchema)),
+      homeAddress: s.optional(
+        s.lazy(() => actWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthgSchema),
+      ),
       homePhone: s.optional(s.string()),
       homeExtension: s.optional(s.string()),
       homeCountryCode: s.optional(s.int()),
@@ -222,7 +226,7 @@ export const actWebApiModelsContactsContactActWebApiGroupsApiSchema: Schema<ActW
       recordManagerId: s.optional(s.string()),
       quickbooksId: s.optional(s.string()),
       nylasContactId: s.optional(s.string()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

@@ -5,13 +5,13 @@ import {
   type ActWebApiModelsActivitiesEmbededActivityContact,
 } from "./act-web-api-models-activities-embeded-activity-contact.js";
 import {
-  actWebApiModelsActivitiesRecurSpec2Schema,
-  type ActWebApiModelsActivitiesRecurSpec2,
-} from "./act-web-api-models-activities-recur-spec2.js";
+  actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema,
+  type ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+} from "./act-web-api-models-activities-recur-spec-variant-vdwzqe.js";
 import {
-  actWebApiModelsAttachmentsAttachment2Schema,
-  type ActWebApiModelsAttachmentsAttachment2,
-} from "./act-web-api-models-attachments-attachment2.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "./act-web-api-models-attachments-attachment-variant-evjgva.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -70,7 +70,7 @@ export type ActWebApiModelsActivitiesActivitySeries = {
   /** Displays the type of the activity. */
   activityTypeName?: string;
   /** Gets the attachment referenced by this note. */
-  attachment?: ActWebApiModelsAttachmentsAttachment2;
+  attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
   /** The banner color. */
   bannerColor?: string;
   /** Additional detailed information about the activity. */
@@ -78,7 +78,7 @@ export type ActWebApiModelsActivitiesActivitySeries = {
   /** A description of the action to be completed. */
   subject?: string;
   /** The recurrence pattern for the activity. */
-  recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+  recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
   /** The date and time the activity was created. */
   created?: Date;
   /** The date and time the activity was last updated. */
@@ -148,11 +148,11 @@ export const actWebApiModelsActivitiesActivitySeriesSchema: Schema<ActWebApiMode
       activityPriorityName: s.optional(s.string()),
       activityTypeId: s.optional(s.int()),
       activityTypeName: s.optional(s.string()),
-      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
       bannerColor: s.optional(s.string()),
       details: s.optional(s.string()),
       subject: s.optional(s.string()),
-      recurSpec: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+      recurSpec: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       scheduledById: s.optional(s.string()),

@@ -7,9 +7,9 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAttachmentsAttachment2Schema,
-  type ActWebApiModelsAttachmentsAttachment2,
-} from "../models/act-web-api-models-attachments-attachment2.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "../models/act-web-api-models-attachments-attachment-variant-evjgva.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -31,8 +31,11 @@ import {
   type ActWebApiModelsOpportunitiesEmbeddedOpportunity,
 } from "../models/act-web-api-models-opportunities-embedded-opportunity.js";
 import { formatSchema, type Format } from "../models/format.js";
+import {
+  showForNotesGetByGroup032215FfSchema,
+  type ShowForNotesGetByGroup032215Ff,
+} from "../models/show-for-notes-get-by-group032215-ff.js";
 import { showForSchema, type ShowFor } from "../models/show-for.js";
-import { showFor1Schema, type ShowFor1 } from "../models/show-for1.js";
 import type { Servers } from "../servers.js";
 
 export class Notes {
@@ -327,7 +330,11 @@ export class Notes {
         auth: noneAuth,
         pathParams: [{ name: "id", value: request.id, schema: s.string() }],
         query: [
-          { name: "showFor", value: request.showFor, schema: s.optional(s.lazy(() => showFor1Schema)) },
+          {
+            name: "showFor",
+            value: request.showFor,
+            schema: s.optional(s.lazy(() => showForNotesGetByGroup032215FfSchema)),
+          },
           { name: "format", value: request.format, schema: s.optional(s.lazy(() => formatSchema)) },
         ],
         headers: [],
@@ -550,7 +557,7 @@ export class Notes {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
           ],
         },
@@ -629,7 +636,7 @@ export class Notes {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
           ],
         },
@@ -743,7 +750,7 @@ export class Notes {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
           ],
         },
@@ -932,7 +939,7 @@ export namespace Notes {
      * Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company
      * contact associations.
      */
-    showFor?: ShowFor1;
+    showFor?: ShowForNotesGetByGroup032215Ff;
     /**
      * Specifics different formats that the API can convert the noteText ((RichText (Default),
      * PlainText, and HyperText).
@@ -1081,7 +1088,7 @@ export namespace Notes {
     /** List a opportunities that are associated to this note entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
   };
 
   export class NotesPatch5F3A0F8FError extends ApiError {
@@ -1129,7 +1136,7 @@ export namespace Notes {
     /** List a opportunities that are associated to this note entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
   };
 
   export class NotesPostDe6D7616Error extends ApiError {
@@ -1202,7 +1209,7 @@ export namespace Notes {
     /** List a opportunities that are associated to this note entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
   };
 
   export class NotesPut3281Df1BError extends ApiError {

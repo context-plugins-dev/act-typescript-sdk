@@ -20,9 +20,9 @@ import {
   type ActWebApiModelsMetaDataPicklistsPickList,
 } from "../models/act-web-api-models-meta-data-picklists-pick-list.js";
 import {
-  actWebApiModelsMetaDataSchemaAssignPicklist1Schema,
-  type ActWebApiModelsMetaDataSchemaAssignPicklist1,
-} from "../models/act-web-api-models-meta-data-schema-assign-picklist1.js";
+  actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema,
+  type ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf,
+} from "../models/act-web-api-models-meta-data-schema-assign-picklist-variant-atrbdf.js";
 import {
   actWebApiModelsMetaDataSchemaColumnSchema,
   type ActWebApiModelsMetaDataSchemaColumn,
@@ -32,9 +32,9 @@ import {
   type ActWebApiModelsMetaDataSchemaEntity,
 } from "../models/act-web-api-models-meta-data-schema-entity.js";
 import {
-  actWebApiModelsMetaDataSchemaFieldBehavior2Schema,
-  type ActWebApiModelsMetaDataSchemaFieldBehavior2,
-} from "../models/act-web-api-models-meta-data-schema-field-behavior2.js";
+  actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema,
+  type ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw,
+} from "../models/act-web-api-models-meta-data-schema-field-behavior-variant-qglvkw.js";
 import {
   actWebApiModelsMetaDataSchemaNewColumnSchema,
   type ActWebApiModelsMetaDataSchemaNewColumn,
@@ -51,10 +51,7 @@ import {
   typeActWebApiMetadataInfoApiSchema,
   type TypeActWebApiMetadataInfoApi,
 } from "../models/type-act-web-api-metadata-info-api.js";
-import {
-  type1ActWebApiMetadataInfoApiSchema,
-  type Type1ActWebApiMetadataInfoApi,
-} from "../models/type1-act-web-api-metadata-info-api.js";
+import { typeYesNoSchema, type TypeYesNo } from "../models/type-yes-no.js";
 import type { Servers } from "../servers.js";
 
 export class MetadataInfo {
@@ -782,7 +779,7 @@ export class MetadataInfo {
           kind: "formUrlEncoded",
           value: [
             { name: "name", value: request.name, schema: s.string() },
-            { name: "type", value: request.type, schema: type1ActWebApiMetadataInfoApiSchema },
+            { name: "type", value: request.type, schema: typeYesNoSchema },
             { name: "length", value: request.length, schema: s.optional(s.int()) },
             { name: "precision", value: request.precision, schema: s.optional(s.int()) },
             { name: "scale", value: request.scale, schema: s.optional(s.int()) },
@@ -797,12 +794,14 @@ export class MetadataInfo {
             {
               name: "picklist",
               value: request.picklist,
-              schema: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaAssignPicklist1Schema)),
+              schema: s.optional(
+                s.lazy(() => actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema),
+              ),
             },
             {
               name: "calculated",
               value: request.calculated,
-              schema: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaFieldBehavior2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema)),
             },
           ],
         },
@@ -1343,7 +1342,7 @@ export namespace MetadataInfo {
     /** The database column alias or display name. */
     name: string;
     /** The Act! field data type. */
-    type: Type1ActWebApiMetadataInfoApi;
+    type: TypeYesNo;
     /** The size of the data type */
     length?: number;
     /** Precision is the number of digits in a number */
@@ -1367,9 +1366,9 @@ export namespace MetadataInfo {
     /** Sets up a change event trigger. */
     leaveEvent?: string;
     /** Provides a drop-down list of the items avaiable for this column */
-    picklist?: ActWebApiModelsMetaDataSchemaAssignPicklist1;
+    picklist?: ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf;
     /** Calculated Field */
-    calculated?: ActWebApiModelsMetaDataSchemaFieldBehavior2;
+    calculated?: ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw;
   };
 
   export class MetadataInfoPostFieldAd1Fa9C5Error extends ApiError {

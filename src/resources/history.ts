@@ -7,9 +7,9 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAttachmentsAttachment1Schema,
-  type ActWebApiModelsAttachmentsAttachment1,
-} from "../models/act-web-api-models-attachments-attachment1.js";
+  actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+} from "../models/act-web-api-models-attachments-attachment-variant-czfkdr.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -35,8 +35,11 @@ import {
   type ActWebApiModelsOpportunitiesEmbeddedOpportunity,
 } from "../models/act-web-api-models-opportunities-embedded-opportunity.js";
 import { formatSchema, type Format } from "../models/format.js";
+import {
+  showForHistoryGetByGroupB093613FSchema,
+  type ShowForHistoryGetByGroupB093613F,
+} from "../models/show-for-history-get-by-group-b093613-f.js";
 import { showForSchema, type ShowFor } from "../models/show-for.js";
-import { showFor1Schema, type ShowFor1 } from "../models/show-for1.js";
 import type { Servers } from "../servers.js";
 
 export class History {
@@ -253,7 +256,11 @@ export class History {
         auth: noneAuth,
         pathParams: [{ name: "id", value: request.id, schema: s.string() }],
         query: [
-          { name: "showFor", value: request.showFor, schema: s.optional(s.lazy(() => showFor1Schema)) },
+          {
+            name: "showFor",
+            value: request.showFor,
+            schema: s.optional(s.lazy(() => showForHistoryGetByGroupB093613FSchema)),
+          },
           { name: "format", value: request.format, schema: s.optional(s.lazy(() => formatSchema)) },
         ],
         headers: [],
@@ -451,7 +458,7 @@ export class History {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema)),
             },
           ],
         },
@@ -543,7 +550,7 @@ export class History {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema)),
             },
           ],
         },
@@ -673,7 +680,7 @@ export class History {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema)),
             },
           ],
         },
@@ -818,7 +825,7 @@ export namespace History {
      * Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company
      * contact associations.
      */
-    showFor?: ShowFor1;
+    showFor?: ShowForHistoryGetByGroupB093613F;
     /**
      * Specifics different formats that the API can convert the details ((RichText (Default),
      * PlainText, and HyperText).
@@ -949,7 +956,7 @@ export namespace History {
     /** List a opportunities that are associated to this history entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this history item. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr;
   };
 
   export class HistoryPatchB2B2Dd81Error extends ApiError {
@@ -1006,7 +1013,7 @@ export namespace History {
     /** List a opportunities that are associated to this history entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this history item. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr;
   };
 
   export class HistoryPostE2B6CabdError extends ApiError {
@@ -1088,7 +1095,7 @@ export namespace History {
     /** List a opportunities that are associated to this history entity. */
     opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
     /** Gets the attachment referenced by this history item. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr;
   };
 
   export class HistoryPut5Ef99B3DError extends ApiError {

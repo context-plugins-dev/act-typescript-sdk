@@ -15,13 +15,13 @@ import {
   type ActWebApiModelsActivitiesEmbededActivityContact,
 } from "../models/act-web-api-models-activities-embeded-activity-contact.js";
 import {
-  actWebApiModelsActivitiesRecurSpec2Schema,
-  type ActWebApiModelsActivitiesRecurSpec2,
-} from "../models/act-web-api-models-activities-recur-spec2.js";
+  actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema,
+  type ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+} from "../models/act-web-api-models-activities-recur-spec-variant-vdwzqe.js";
 import {
-  actWebApiModelsAttachmentsAttachment2Schema,
-  type ActWebApiModelsAttachmentsAttachment2,
-} from "../models/act-web-api-models-attachments-attachment2.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "../models/act-web-api-models-attachments-attachment-variant-evjgva.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -235,7 +235,7 @@ export class ActivitySeries {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -243,7 +243,7 @@ export class ActivitySeries {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -360,7 +360,7 @@ export class ActivitySeries {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -368,7 +368,7 @@ export class ActivitySeries {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -485,7 +485,7 @@ export class ActivitySeries {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -493,7 +493,7 @@ export class ActivitySeries {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -667,7 +667,7 @@ export namespace ActivitySeries {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -675,7 +675,7 @@ export namespace ActivitySeries {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -784,7 +784,7 @@ export namespace ActivitySeries {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -792,7 +792,7 @@ export namespace ActivitySeries {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -903,7 +903,7 @@ export namespace ActivitySeries {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment2;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -911,7 +911,7 @@ export namespace ActivitySeries {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */

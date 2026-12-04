@@ -1,17 +1,17 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAddress3Schema,
-  type ActWebApiModelsAddress3,
-} from "./act-web-api-models-address3.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaaSchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaa,
+} from "./act-web-api-models-address-act-web-api-models-companies-company-variant-ubgfaa.js";
 import {
-  actWebApiModelsAddress4ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress4ActWebApiGroupsApi,
-} from "./act-web-api-models-address4-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxvSchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxv,
+} from "./act-web-api-models-address-act-web-api-models-companies-company-variant-wxdvxv.js";
 import {
-  actWebApiModelsAddress6ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress6ActWebApiGroupsApi,
-} from "./act-web-api-models-address6-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanySchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompany,
+} from "./act-web-api-models-address-act-web-api-models-companies-company.js";
 
 /** A company is any entity that engages in business. */
 export type ActWebApiModelsCompaniesCompanyActWebApiGroupsApi = {
@@ -20,9 +20,9 @@ export type ActWebApiModelsCompaniesCompanyActWebApiGroupsApi = {
   /** The company's given name. */
   name?: string;
   /** The company's business address. */
-  address?: ActWebApiModelsAddress4ActWebApiGroupsApi;
+  address?: ActWebApiModelsAddressActWebApiModelsCompaniesCompany;
   /** The company's billing address. */
-  billingAddress?: ActWebApiModelsAddress3;
+  billingAddress?: ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxv;
   /** A brief written representation or account of this company. */
   description?: string;
   /**
@@ -76,7 +76,7 @@ export type ActWebApiModelsCompaniesCompanyActWebApiGroupsApi = {
    */
   revenue?: number;
   /** The company's shipping address. */
-  shippingAddress?: ActWebApiModelsAddress6ActWebApiGroupsApi;
+  shippingAddress?: ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaa;
   /**
    * Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the
    * U.S. government to business establishments to identify the primary business of the
@@ -98,7 +98,7 @@ export type ActWebApiModelsCompaniesCompanyActWebApiGroupsApi = {
   website?: string;
   /** The record manager. */
   recordManagerId?: string;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -112,8 +112,10 @@ export const actWebApiModelsCompaniesCompanyActWebApiGroupsApiSchema: Schema<Act
     {
       id: s.optional(s.string()),
       name: s.optional(s.string()),
-      address: s.optional(s.lazy(() => actWebApiModelsAddress4ActWebApiGroupsApiSchema)),
-      billingAddress: s.optional(s.lazy(() => actWebApiModelsAddress3Schema)),
+      address: s.optional(s.lazy(() => actWebApiModelsAddressActWebApiModelsCompaniesCompanySchema)),
+      billingAddress: s.optional(
+        s.lazy(() => actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxvSchema),
+      ),
       description: s.optional(s.string()),
       division: s.optional(s.string()),
       fax: s.optional(s.string()),
@@ -133,7 +135,9 @@ export const actWebApiModelsCompaniesCompanyActWebApiGroupsApiSchema: Schema<Act
       referredBy: s.optional(s.string()),
       region: s.optional(s.string()),
       revenue: s.optional(s.float64()),
-      shippingAddress: s.optional(s.lazy(() => actWebApiModelsAddress6ActWebApiGroupsApiSchema)),
+      shippingAddress: s.optional(
+        s.lazy(() => actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaaSchema),
+      ),
       sicCode: s.optional(s.string()),
       territory: s.optional(s.string()),
       tickerSymbol: s.optional(s.string()),
@@ -141,7 +145,7 @@ export const actWebApiModelsCompaniesCompanyActWebApiGroupsApiSchema: Schema<Act
       tollFreeExtension: s.optional(s.string()),
       website: s.optional(s.string()),
       recordManagerId: s.optional(s.string()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

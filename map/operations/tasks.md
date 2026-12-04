@@ -201,11 +201,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 
 ### tasksGetRecurringTasks662Bb41B
 
-- **Signature**: `tasksGetRecurringTasks662Bb41B(request?: Tasks.TasksGetRecurringTasks662Bb41BRequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[], Tasks.TasksGetRecurringTasks662Bb41BError>`
+- **Signature**: `tasksGetRecurringTasks662Bb41B(request?: Tasks.TasksGetRecurringTasks662Bb41BRequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeries[], Tasks.TasksGetRecurringTasks662Bb41BError>`
 - **Wire**: `GET /api/recurring-tasks`
 - **Auth**: none — public; no credential is sent
 - **Request body**: none — no `Content-Type` header is sent
-- **Returns**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[]` — a bare `application/json` array; the success type *is* the array, not a wrapper model
+- **Returns**: `ActWebApiModelsActivitiesActivitySeries[]` — a bare `application/json` array; the success type *is* the array, not a wrapper model
 - **Error**: `ActError` with `kind: "api"`, an instance of `Tasks.TasksGetRecurringTasks662Bb41BError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error400"` [400] no body · `"error401"` [401] no body · `"error500"` [500] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
@@ -222,15 +222,15 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `Format` | `formatSchema` | `src/models/format.ts` |
 | `Restriction` | `restrictionSchema` | `src/models/restriction.ts` |
 | `FilterBy` | `filterBySchema` | `src/models/filter-by.ts` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema` | `src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts` |
+| `ActWebApiModelsActivitiesActivitySeries` | `actWebApiModelsActivitiesActivitySeriesSchema` | `src/models/act-web-api-models-activities-activity-series.ts` |
 
 ### tasksGetRecurringTasks6D8Fb44E
 
-- **Signature**: `tasksGetRecurringTasks6D8Fb44E(request: Tasks.TasksGetRecurringTasks6D8Fb44ERequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksGetRecurringTasks6D8Fb44EError>`
+- **Signature**: `tasksGetRecurringTasks6D8Fb44E(request: Tasks.TasksGetRecurringTasks6D8Fb44ERequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksGetRecurringTasks6D8Fb44EError>`
 - **Wire**: `GET /api/recurring-tasks/{recurringId}`
 - **Auth**: none — public; no credential is sent
 - **Request body**: none — no `Content-Type` header is sent
-- **Returns**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
+- **Returns**: `ActWebApiModelsActivitiesActivitySeries`
 - **Error**: `ActError` with `kind: "api"`, an instance of `Tasks.TasksGetRecurringTasks6D8Fb44EError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error400"` [400] no body · `"error401"` [401] no body · `"error404"` [404] no body · `"error500"` [500] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
@@ -244,7 +244,7 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema` | `src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts` |
+| `ActWebApiModelsActivitiesActivitySeries` | `actWebApiModelsActivitiesActivitySeriesSchema` | `src/models/act-web-api-models-activities-activity-series.ts` |
 
 ### tasksGetTaskAlarmUpdates31784C81
 
@@ -361,12 +361,12 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 
 ### tasksPatchRecurringTasksAe95Dd6C
 
-- **Signature**: `tasksPatchRecurringTasksAe95Dd6C(request: Tasks.TasksPatchRecurringTasksAe95Dd6CRequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPatchRecurringTasksAe95Dd6CError>`
+- **Signature**: `tasksPatchRecurringTasksAe95Dd6C(request: Tasks.TasksPatchRecurringTasksAe95Dd6CRequest, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPatchRecurringTasksAe95Dd6CError>`
 - **Wire**: `PATCH /api/recurring-tasks/{recurringId}`
 - **Auth**: none — public; no credential is sent
 - **Request body**: `application/x-www-form-urlencoded;charset=UTF-8` — every field marked `form`
 - **SDK-sent**: `header Idempotency-Key` (minted per call)
-- **Returns**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
+- **Returns**: `ActWebApiModelsActivitiesActivitySeries`
 - **Error**: `ActError` with `kind: "api"`, an instance of `Tasks.TasksPatchRecurringTasksAe95Dd6CError` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error400"` [400] no body · `"error401"` [401] no body · `"error404"` [404] no body · `"error500"` [500] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
@@ -398,11 +398,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | `string` | no |
 | `activityTypeId` | `form` | `number` | no |
 | `activityTypeName` | `form` | `string` | no |
-| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | `string` | no |
 | `details` | `form` | `string` | no |
 | `subject` | `form` | `string` | no |
-| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | `Date` (date-time) | no |
 | `edited` | `form` | `Date` (date-time) | no |
 | `scheduledById` | `form` | `string` | no |
@@ -421,13 +421,13 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema` | `src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts` |
+| `ActWebApiModelsActivitiesActivitySeries` | `actWebApiModelsActivitiesActivitySeriesSchema` | `src/models/act-web-api-models-activities-activity-series.ts` |
 
 ### tasksPatchTasks419Eca90
 
@@ -469,11 +469,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -492,8 +492,8 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
@@ -502,12 +502,12 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 
 ### tasksPostRecurringTask6D08C5A4
 
-- **Signature**: `tasksPostRecurringTask6D08C5A4(request?: Tasks.TasksPostRecurringTask6D08C5A4Request, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPostRecurringTask6D08C5A4Error>`
+- **Signature**: `tasksPostRecurringTask6D08C5A4(request?: Tasks.TasksPostRecurringTask6D08C5A4Request, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPostRecurringTask6D08C5A4Error>`
 - **Wire**: `POST /api/recurring-tasks`
 - **Auth**: none — public; no credential is sent
 - **Request body**: `application/x-www-form-urlencoded;charset=UTF-8` — every field marked `form`
 - **SDK-sent**: `header Idempotency-Key` (minted per call)
-- **Returns**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
+- **Returns**: `ActWebApiModelsActivitiesActivitySeries`
 - **Error**: `ActError` with `kind: "api"`, an instance of `Tasks.TasksPostRecurringTask6D08C5A4Error` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error400"` [400] no body · `"error401"` [401] no body · `"error404"` [404] no body · `"error500"` [500] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
@@ -538,11 +538,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | `string` | no |
 | `activityTypeId` | `form` | `number` | no |
 | `activityTypeName` | `form` | `string` | no |
-| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | `string` | no |
 | `details` | `form` | `string` | no |
 | `subject` | `form` | `string` | no |
-| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | `Date` (date-time) | no |
 | `edited` | `form` | `Date` (date-time) | no |
 | `scheduledById` | `form` | `string` | no |
@@ -561,13 +561,13 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema` | `src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts` |
+| `ActWebApiModelsActivitiesActivitySeries` | `actWebApiModelsActivitiesActivitySeriesSchema` | `src/models/act-web-api-models-activities-activity-series.ts` |
 
 ### tasksPostScheduledForActivity8C8B84E3
 
@@ -609,11 +609,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -632,8 +632,8 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
@@ -679,11 +679,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -702,8 +702,8 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
@@ -903,12 +903,12 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 
 ### tasksPutRecurringTask0777Aa11
 
-- **Signature**: `tasksPutRecurringTask0777Aa11(request: Tasks.TasksPutRecurringTask0777Aa11Request, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPutRecurringTask0777Aa11Error>`
+- **Signature**: `tasksPutRecurringTask0777Aa11(request: Tasks.TasksPutRecurringTask0777Aa11Request, options?: RequestOptions): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPutRecurringTask0777Aa11Error>`
 - **Wire**: `PUT /api/recurring-tasks/{recurringId}`
 - **Auth**: none — public; no credential is sent
 - **Request body**: `application/x-www-form-urlencoded;charset=UTF-8` — every field marked `form`
 - **SDK-sent**: `header Idempotency-Key` (minted per call)
-- **Returns**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
+- **Returns**: `ActWebApiModelsActivitiesActivitySeries`
 - **Error**: `ActError` with `kind: "api"`, an instance of `Tasks.TasksPutRecurringTask0777Aa11Error` — **typed arms**, narrowed on `err.payload.kind`
 - **Error arms**: `"error400"` [400] no body · `"error401"` [401] no body · `"error404"` [404] no body · `"error500"` [500] no body · `"undeclared"` [any other] `rawBody: ArrayBuffer`
 
@@ -940,11 +940,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | `string` | no |
 | `activityTypeId` | `form` | `number` | no |
 | `activityTypeName` | `form` | `string` | no |
-| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | `string` | no |
 | `details` | `form` | `string` | no |
 | `subject` | `form` | `string` | no |
-| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | `Date` (date-time) | no |
 | `edited` | `form` | `Date` (date-time) | no |
 | `scheduledById` | `form` | `string` | no |
@@ -963,13 +963,13 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema` | `src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts` |
+| `ActWebApiModelsActivitiesActivitySeries` | `actWebApiModelsActivitiesActivitySeriesSchema` | `src/models/act-web-api-models-activities-activity-series.ts` |
 
 ### tasksPutScheduledForActivity625Fbbdc
 
@@ -1047,11 +1047,11 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -1070,8 +1070,8 @@ Accessor: `client.tasks` · Source: `src/resources/tasks.ts` · 37 operations ·
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema` | `src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |

@@ -7,17 +7,17 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAddress1ActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsAddress1ActWebApiSecondaryContactsApi,
-} from "../models/act-web-api-models-address1-act-web-api-secondary-contacts-api.js";
+  actWebApiModelsAddressVariantBhwthgSchema,
+  type ActWebApiModelsAddressVariantBhwthg,
+} from "../models/act-web-api-models-address-variant-bhwthg.js";
 import {
-  actWebApiModelsAddress2ActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsAddress2ActWebApiSecondaryContactsApi,
-} from "../models/act-web-api-models-address2-act-web-api-secondary-contacts-api.js";
+  actWebApiModelsAddressVariantHnjfvwSchema,
+  type ActWebApiModelsAddressVariantHnjfvw,
+} from "../models/act-web-api-models-address-variant-hnjfvw.js";
 import {
-  actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
-} from "../models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.js";
+  actWebApiModelsContactsContactActWebApiContactsApiSchema,
+  type ActWebApiModelsContactsContactActWebApiContactsApi,
+} from "../models/act-web-api-models-contacts-contact-act-web-api-contacts-api.js";
 import { phoneFormatSchema, type PhoneFormat } from "../models/phone-format.js";
 import type { Servers } from "../servers.js";
 
@@ -85,7 +85,7 @@ export class SecondaryContacts {
     request: SecondaryContacts.SecondaryContactsGet5Ae7C09DRequest,
     options?: RequestOptions,
   ): ApiPromise<
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
+    ActWebApiModelsContactsContactActWebApiContactsApi,
     SecondaryContacts.SecondaryContactsGet5Ae7C09DError
   > {
     return this.#rawClient.execute(
@@ -108,7 +108,7 @@ export class SecondaryContacts {
         body: { kind: "empty" },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema },
+        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiContactsApiSchema },
         errorFactory: SecondaryContacts.SecondaryContactsGet5Ae7C09DError,
       },
       options,
@@ -132,7 +132,7 @@ export class SecondaryContacts {
     request: SecondaryContacts.SecondaryContactsGetCd9Bb980Request,
     options?: RequestOptions,
   ): ApiPromise<
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi[],
+    ActWebApiModelsContactsContactActWebApiContactsApi[],
     SecondaryContacts.SecondaryContactsGetCd9Bb980Error
   > {
     return this.#rawClient.execute(
@@ -154,7 +154,7 @@ export class SecondaryContacts {
       {
         success: {
           kind: "json",
-          schema: s.array(s.lazy(() => actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema)),
+          schema: s.array(s.lazy(() => actWebApiModelsContactsContactActWebApiContactsApiSchema)),
         },
         errorFactory: SecondaryContacts.SecondaryContactsGetCd9Bb980Error,
       },
@@ -179,7 +179,7 @@ export class SecondaryContacts {
     request: SecondaryContacts.SecondaryContactsPatch29Cc2E85Request,
     options?: RequestOptions,
   ): ApiPromise<
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
+    ActWebApiModelsContactsContactActWebApiContactsApi,
     SecondaryContacts.SecondaryContactsPatch29Cc2E85Error
   > {
     return this.#rawClient.execute(
@@ -243,7 +243,7 @@ export class SecondaryContacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -260,7 +260,7 @@ export class SecondaryContacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -290,7 +290,7 @@ export class SecondaryContacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -300,7 +300,7 @@ export class SecondaryContacts {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema },
+        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiContactsApiSchema },
         errorFactory: SecondaryContacts.SecondaryContactsPatch29Cc2E85Error,
       },
       options,
@@ -324,7 +324,7 @@ export class SecondaryContacts {
     request: SecondaryContacts.SecondaryContactsPostC7Cbe102Request,
     options?: RequestOptions,
   ): ApiPromise<
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
+    ActWebApiModelsContactsContactActWebApiContactsApi,
     SecondaryContacts.SecondaryContactsPostC7Cbe102Error
   > {
     return this.#rawClient.execute(
@@ -385,7 +385,7 @@ export class SecondaryContacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -402,7 +402,7 @@ export class SecondaryContacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -432,7 +432,7 @@ export class SecondaryContacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -442,7 +442,7 @@ export class SecondaryContacts {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema },
+        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiContactsApiSchema },
         errorFactory: SecondaryContacts.SecondaryContactsPostC7Cbe102Error,
       },
       options,
@@ -504,7 +504,7 @@ export class SecondaryContacts {
     request: SecondaryContacts.SecondaryContactsPut5975Aaf3Request,
     options?: RequestOptions,
   ): ApiPromise<
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
+    ActWebApiModelsContactsContactActWebApiContactsApi,
     SecondaryContacts.SecondaryContactsPut5975Aaf3Error
   > {
     return this.#rawClient.execute(
@@ -568,7 +568,7 @@ export class SecondaryContacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -585,7 +585,7 @@ export class SecondaryContacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2ActWebApiSecondaryContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -615,7 +615,7 @@ export class SecondaryContacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -625,7 +625,7 @@ export class SecondaryContacts {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema },
+        success: { kind: "json", schema: actWebApiModelsContactsContactActWebApiContactsApiSchema },
         errorFactory: SecondaryContacts.SecondaryContactsPut5975Aaf3Error,
       },
       options,
@@ -776,7 +776,7 @@ export namespace SecondaryContacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -802,7 +802,7 @@ export namespace SecondaryContacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -835,7 +835,7 @@ export namespace SecondaryContacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -936,7 +936,7 @@ export namespace SecondaryContacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -962,7 +962,7 @@ export namespace SecondaryContacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -995,7 +995,7 @@ export namespace SecondaryContacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -1121,7 +1121,7 @@ export namespace SecondaryContacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -1147,7 +1147,7 @@ export namespace SecondaryContacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -1180,7 +1180,7 @@ export namespace SecondaryContacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;

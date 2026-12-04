@@ -47,7 +47,10 @@ export { FirsDayOfWorkWeek, firsDayOfWorkWeekSchema } from "./models/firs-day-of
 export { LockTypeId, lockTypeIdSchema } from "./models/lock-type-id.js";
 export { LogicalOperator, logicalOperatorSchema } from "./models/logical-operator.js";
 export { Monitor, monitorSchema } from "./models/monitor.js";
-export { Monitor1, monitor1Schema } from "./models/monitor1.js";
+export {
+  MonitorActWebApiModelsWebHooksRegistrationViewModel,
+  monitorActWebApiModelsWebHooksRegistrationViewModelSchema,
+} from "./models/monitor-act-web-api-models-web-hooks-registration-view-model.js";
 export { Name, nameSchema } from "./models/name.js";
 export { Operator, operatorSchema } from "./models/operator.js";
 export { Ordinal, ordinalSchema } from "./models/ordinal.js";
@@ -55,11 +58,8 @@ export { Reason, reasonSchema } from "./models/reason.js";
 export { ReasonId, reasonIdSchema } from "./models/reason-id.js";
 export { RecordType, recordTypeSchema } from "./models/record-type.js";
 export { RecurType, recurTypeSchema } from "./models/recur-type.js";
-export { Status1, status1Schema } from "./models/status1.js";
-export {
-  Status1ActWebApiOpportunitiesApi,
-  status1ActWebApiOpportunitiesApiSchema,
-} from "./models/status1-act-web-api-opportunities-api.js";
+export { StatusOpen, statusOpenSchema } from "./models/status-open.js";
+export { StatusVariantHzilgy, statusVariantHzilgySchema } from "./models/status-variant-hzilgy.js";
 export {
   StatusActWebApiGroupsApi,
   statusActWebApiGroupsApiSchema,
@@ -68,19 +68,26 @@ export {
   StatusActWebApiUsersApi,
   statusActWebApiUsersApiSchema,
 } from "./models/status-act-web-api-users-api.js";
-export { TriggerEvent, triggerEventSchema } from "./models/trigger-event.js";
-export { TriggerEvent1, triggerEvent1Schema } from "./models/trigger-event1.js";
-export { Type, typeSchema } from "./models/type.js";
-export { Type1, type1Schema } from "./models/type1.js";
 export {
-  Type1ActWebApiMetadataInfoApi,
-  type1ActWebApiMetadataInfoApiSchema,
-} from "./models/type1-act-web-api-metadata-info-api.js";
+  StatusActWebApiModelsOpportunitiesOpportunity,
+  statusActWebApiModelsOpportunitiesOpportunitySchema,
+} from "./models/status-act-web-api-models-opportunities-opportunity.js";
+export { TriggerEvent, triggerEventSchema } from "./models/trigger-event.js";
+export {
+  TriggerEventActWebApiModelsWebHooksRegistrationViewModel,
+  triggerEventActWebApiModelsWebHooksRegistrationViewModelSchema,
+} from "./models/trigger-event-act-web-api-models-web-hooks-registration-view-model.js";
+export { Type, typeSchema } from "./models/type.js";
+export { TypeYesNo, typeYesNoSchema } from "./models/type-yes-no.js";
 export {
   TypeActWebApiMetadataInfoApi,
   typeActWebApiMetadataInfoApiSchema,
 } from "./models/type-act-web-api-metadata-info-api.js";
 export { TypeActWebApiUsersApi, typeActWebApiUsersApiSchema } from "./models/type-act-web-api-users-api.js";
+export {
+  TypeActWebApiModelsUsersAccessor,
+  typeActWebApiModelsUsersAccessorSchema,
+} from "./models/type-act-web-api-models-users-accessor.js";
 export { TypedDay, typedDaySchema } from "./models/typed-day.js";
 export {
   actWebApiControllersAnalyticsPipelineSchema,
@@ -98,10 +105,6 @@ export {
   actWebApiModelsActivitiesActivitySeriesSchema,
   type ActWebApiModelsActivitiesActivitySeries,
 } from "./models/act-web-api-models-activities-activity-series.js";
-export {
-  actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema,
-  type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-} from "./models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.js";
 export {
   actWebApiModelsActivitiesAlarmedActivitySchema,
   type ActWebApiModelsActivitiesAlarmedActivity,
@@ -127,65 +130,61 @@ export {
   type ActWebApiModelsActivitiesRecurSpec,
 } from "./models/act-web-api-models-activities-recur-spec.js";
 export {
-  actWebApiModelsActivitiesRecurSpec2Schema,
-  type ActWebApiModelsActivitiesRecurSpec2,
-} from "./models/act-web-api-models-activities-recur-spec2.js";
+  actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema,
+  type ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+} from "./models/act-web-api-models-activities-recur-spec-variant-vdwzqe.js";
 export {
   actWebApiModelsAddressSchema,
   type ActWebApiModelsAddress,
 } from "./models/act-web-api-models-address.js";
 export {
-  actWebApiModelsAddress1Schema,
-  type ActWebApiModelsAddress1,
-} from "./models/act-web-api-models-address1.js";
+  actWebApiModelsAddressVariantBhwthgSchema,
+  type ActWebApiModelsAddressVariantBhwthg,
+} from "./models/act-web-api-models-address-variant-bhwthg.js";
 export {
-  actWebApiModelsAddress1ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress1ActWebApiGroupsApi,
-} from "./models/act-web-api-models-address1-act-web-api-groups-api.js";
+  actWebApiModelsAddressVariantHnjfvwSchema,
+  type ActWebApiModelsAddressVariantHnjfvw,
+} from "./models/act-web-api-models-address-variant-hnjfvw.js";
 export {
-  actWebApiModelsAddress1ActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsAddress1ActWebApiSecondaryContactsApi,
-} from "./models/act-web-api-models-address1-act-web-api-secondary-contacts-api.js";
+  actWebApiModelsAddressVariantQsmirvSchema,
+  type ActWebApiModelsAddressVariantQsmirv,
+} from "./models/act-web-api-models-address-variant-qsmirv.js";
 export {
-  actWebApiModelsAddress2Schema,
-  type ActWebApiModelsAddress2,
-} from "./models/act-web-api-models-address2.js";
+  actWebApiModelsAddressVariantSuwimiSchema,
+  type ActWebApiModelsAddressVariantSuwimi,
+} from "./models/act-web-api-models-address-variant-suwimi.js";
 export {
-  actWebApiModelsAddress2ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress2ActWebApiGroupsApi,
-} from "./models/act-web-api-models-address2-act-web-api-groups-api.js";
+  actWebApiModelsAddressVariantUbgfaaSchema,
+  type ActWebApiModelsAddressVariantUbgfaa,
+} from "./models/act-web-api-models-address-variant-ubgfaa.js";
 export {
-  actWebApiModelsAddress2ActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsAddress2ActWebApiSecondaryContactsApi,
-} from "./models/act-web-api-models-address2-act-web-api-secondary-contacts-api.js";
+  actWebApiModelsAddressVariantWxdvxvSchema,
+  type ActWebApiModelsAddressVariantWxdvxv,
+} from "./models/act-web-api-models-address-variant-wxdvxv.js";
 export {
-  actWebApiModelsAddress3Schema,
-  type ActWebApiModelsAddress3,
-} from "./models/act-web-api-models-address3.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanySchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompany,
+} from "./models/act-web-api-models-address-act-web-api-models-companies-company.js";
 export {
-  actWebApiModelsAddress3ActWebApiContactsApiSchema,
-  type ActWebApiModelsAddress3ActWebApiContactsApi,
-} from "./models/act-web-api-models-address3-act-web-api-contacts-api.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaaSchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaa,
+} from "./models/act-web-api-models-address-act-web-api-models-companies-company-variant-ubgfaa.js";
 export {
-  actWebApiModelsAddress3ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress3ActWebApiGroupsApi,
-} from "./models/act-web-api-models-address3-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxvSchema,
+  type ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxv,
+} from "./models/act-web-api-models-address-act-web-api-models-companies-company-variant-wxdvxv.js";
 export {
-  actWebApiModelsAddress4Schema,
-  type ActWebApiModelsAddress4,
-} from "./models/act-web-api-models-address4.js";
+  actWebApiModelsAddressActWebApiModelsContactsContactSchema,
+  type ActWebApiModelsAddressActWebApiModelsContactsContact,
+} from "./models/act-web-api-models-address-act-web-api-models-contacts-contact.js";
 export {
-  actWebApiModelsAddress4ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress4ActWebApiGroupsApi,
-} from "./models/act-web-api-models-address4-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthgSchema,
+  type ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthg,
+} from "./models/act-web-api-models-address-act-web-api-models-contacts-contact-variant-bhwthg.js";
 export {
-  actWebApiModelsAddress6Schema,
-  type ActWebApiModelsAddress6,
-} from "./models/act-web-api-models-address6.js";
-export {
-  actWebApiModelsAddress6ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress6ActWebApiGroupsApi,
-} from "./models/act-web-api-models-address6-act-web-api-groups-api.js";
+  actWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvwSchema,
+  type ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvw,
+} from "./models/act-web-api-models-address-act-web-api-models-contacts-contact-variant-hnjfvw.js";
 export {
   actWebApiModelsAnalyticsCampaignInfoSchema,
   type ActWebApiModelsAnalyticsCampaignInfo,
@@ -299,17 +298,13 @@ export {
   type ActWebApiModelsAttachmentsAttachment,
 } from "./models/act-web-api-models-attachments-attachment.js";
 export {
-  actWebApiModelsAttachmentsAttachment1Schema,
-  type ActWebApiModelsAttachmentsAttachment1,
-} from "./models/act-web-api-models-attachments-attachment1.js";
+  actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+} from "./models/act-web-api-models-attachments-attachment-variant-czfkdr.js";
 export {
-  actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema,
-  type ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi,
-} from "./models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.js";
-export {
-  actWebApiModelsAttachmentsAttachment2Schema,
-  type ActWebApiModelsAttachmentsAttachment2,
-} from "./models/act-web-api-models-attachments-attachment2.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "./models/act-web-api-models-attachments-attachment-variant-evjgva.js";
 export {
   actWebApiModelsCalendarCalendarPreferencesSchema,
   type ActWebApiModelsCalendarCalendarPreferences,
@@ -371,10 +366,6 @@ export {
   type ActWebApiModelsContactsContactActWebApiGroupsApi,
 } from "./models/act-web-api-models-contacts-contact-act-web-api-groups-api.js";
 export {
-  actWebApiModelsContactsContactActWebApiSecondaryContactsApiSchema,
-  type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
-} from "./models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.js";
-export {
   actWebApiModelsContactsEmbeddedContactSchema,
   type ActWebApiModelsContactsEmbeddedContact,
 } from "./models/act-web-api-models-contacts-embedded-contact.js";
@@ -415,9 +406,9 @@ export {
   type ActWebApiModelsGeographicsCountry,
 } from "./models/act-web-api-models-geographics-country.js";
 export {
-  actWebApiModelsGeographicsCountry1Schema,
-  type ActWebApiModelsGeographicsCountry1,
-} from "./models/act-web-api-models-geographics-country1.js";
+  actWebApiModelsGeographicsCountryActWebApiModelsGeographicsMaskSchema,
+  type ActWebApiModelsGeographicsCountryActWebApiModelsGeographicsMask,
+} from "./models/act-web-api-models-geographics-country-act-web-api-models-geographics-mask.js";
 export {
   actWebApiModelsGeographicsMaskSchema,
   type ActWebApiModelsGeographicsMask,
@@ -443,9 +434,9 @@ export {
   type ActWebApiModelsHistoriesHistoryType,
 } from "./models/act-web-api-models-histories-history-type.js";
 export {
-  actWebApiModelsHistoriesHistoryType1Schema,
-  type ActWebApiModelsHistoriesHistoryType1,
-} from "./models/act-web-api-models-histories-history-type1.js";
+  actWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivitySchema,
+  type ActWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivity,
+} from "./models/act-web-api-models-histories-history-type-act-web-api-models-activities-clear-activity.js";
 export {
   actWebApiModelsImportGenerateImportSchema,
   type ActWebApiModelsImportGenerateImport,
@@ -483,9 +474,9 @@ export {
   type ActWebApiModelsListsDynamicListDropdown,
 } from "./models/act-web-api-models-lists-dynamic-list-dropdown.js";
 export {
-  actWebApiModelsListsDynamicListDropdown2Schema,
-  type ActWebApiModelsListsDynamicListDropdown2,
-} from "./models/act-web-api-models-lists-dynamic-list-dropdown2.js";
+  actWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFieldsSchema,
+  type ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFields,
+} from "./models/act-web-api-models-lists-dynamic-list-dropdown-act-web-api-models-lists-dynamic-list-metadata-fields.js";
 export {
   actWebApiModelsListsDynamicListMetadataSchema,
   type ActWebApiModelsListsDynamicListMetadata,
@@ -535,9 +526,9 @@ export {
   type ActWebApiModelsMetaDataSchemaAssignPicklist,
 } from "./models/act-web-api-models-meta-data-schema-assign-picklist.js";
 export {
-  actWebApiModelsMetaDataSchemaAssignPicklist1Schema,
-  type ActWebApiModelsMetaDataSchemaAssignPicklist1,
-} from "./models/act-web-api-models-meta-data-schema-assign-picklist1.js";
+  actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema,
+  type ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf,
+} from "./models/act-web-api-models-meta-data-schema-assign-picklist-variant-atrbdf.js";
 export {
   actWebApiModelsMetaDataSchemaColumnSchema,
   type ActWebApiModelsMetaDataSchemaColumn,
@@ -551,9 +542,9 @@ export {
   type ActWebApiModelsMetaDataSchemaFieldBehavior,
 } from "./models/act-web-api-models-meta-data-schema-field-behavior.js";
 export {
-  actWebApiModelsMetaDataSchemaFieldBehavior2Schema,
-  type ActWebApiModelsMetaDataSchemaFieldBehavior2,
-} from "./models/act-web-api-models-meta-data-schema-field-behavior2.js";
+  actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema,
+  type ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw,
+} from "./models/act-web-api-models-meta-data-schema-field-behavior-variant-qglvkw.js";
 export {
   actWebApiModelsMetaDataSchemaNewColumnSchema,
   type ActWebApiModelsMetaDataSchemaNewColumn,
@@ -607,41 +598,41 @@ export {
   type ActWebApiModelsOpportunitiesProcess,
 } from "./models/act-web-api-models-opportunities-process.js";
 export {
-  actWebApiModelsOpportunitiesProcess1Schema,
-  type ActWebApiModelsOpportunitiesProcess1,
-} from "./models/act-web-api-models-opportunities-process1.js";
-export {
-  actWebApiModelsOpportunitiesProcess2Schema,
-  type ActWebApiModelsOpportunitiesProcess2,
-} from "./models/act-web-api-models-opportunities-process2.js";
-export {
   actWebApiModelsOpportunitiesProcessRequestSchema,
   type ActWebApiModelsOpportunitiesProcessRequest,
 } from "./models/act-web-api-models-opportunities-process-request.js";
+export {
+  actWebApiModelsOpportunitiesProcessVariantAziqqtSchema,
+  type ActWebApiModelsOpportunitiesProcessVariantAziqqt,
+} from "./models/act-web-api-models-opportunities-process-variant-aziqqt.js";
 export {
   actWebApiModelsOpportunitiesProcessActWebApiOpportunitiesApiSchema,
   type ActWebApiModelsOpportunitiesProcessActWebApiOpportunitiesApi,
 } from "./models/act-web-api-models-opportunities-process-act-web-api-opportunities-api.js";
 export {
+  actWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStageSchema,
+  type ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStage,
+} from "./models/act-web-api-models-opportunities-process-act-web-api-models-opportunities-stage.js";
+export {
   actWebApiModelsOpportunitiesStageSchema,
   type ActWebApiModelsOpportunitiesStage,
 } from "./models/act-web-api-models-opportunities-stage.js";
-export {
-  actWebApiModelsOpportunitiesStage1Schema,
-  type ActWebApiModelsOpportunitiesStage1,
-} from "./models/act-web-api-models-opportunities-stage1.js";
-export {
-  actWebApiModelsOpportunitiesStage2Schema,
-  type ActWebApiModelsOpportunitiesStage2,
-} from "./models/act-web-api-models-opportunities-stage2.js";
 export {
   actWebApiModelsOpportunitiesStageInfoSchema,
   type ActWebApiModelsOpportunitiesStageInfo,
 } from "./models/act-web-api-models-opportunities-stage-info.js";
 export {
+  actWebApiModelsOpportunitiesStageVariantVthvwcSchema,
+  type ActWebApiModelsOpportunitiesStageVariantVthvwc,
+} from "./models/act-web-api-models-opportunities-stage-variant-vthvwc.js";
+export {
   actWebApiModelsOpportunitiesStageActWebApiOpportunitiesApiSchema,
   type ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi,
 } from "./models/act-web-api-models-opportunities-stage-act-web-api-opportunities-api.js";
+export {
+  actWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunitySchema,
+  type ActWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunity,
+} from "./models/act-web-api-models-opportunities-stage-act-web-api-models-opportunities-opportunity.js";
 export {
   actWebApiModelsPreferencesCalendarColorPaletteSchema,
   type ActWebApiModelsPreferencesCalendarColorPalette,
@@ -755,9 +746,9 @@ export {
   type ActWebApiModelsUsersFeatureSet,
 } from "./models/act-web-api-models-users-feature-set.js";
 export {
-  actWebApiModelsUsersFeatureSet2Schema,
-  type ActWebApiModelsUsersFeatureSet2,
-} from "./models/act-web-api-models-users-feature-set2.js";
+  actWebApiModelsUsersFeatureSetActWebApiModelsUsersFeatureSchema,
+  type ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeature,
+} from "./models/act-web-api-models-users-feature-set-act-web-api-models-users-feature.js";
 export {
   actWebApiModelsUsersHyperLinksSchema,
   type ActWebApiModelsUsersHyperLinks,
@@ -795,9 +786,9 @@ export {
   type ActWebApiModelsUtilitiesDateFormat,
 } from "./models/act-web-api-models-utilities-date-format.js";
 export {
-  actWebApiModelsUtilitiesDateFormat1Schema,
-  type ActWebApiModelsUtilitiesDateFormat1,
-} from "./models/act-web-api-models-utilities-date-format1.js";
+  actWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCultureSchema,
+  type ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCulture,
+} from "./models/act-web-api-models-utilities-date-format-act-web-api-models-utilities-culture.js";
 export {
   actWebApiModelsUtilitiesLicenseInfoSchema,
   type ActWebApiModelsUtilitiesLicenseInfo,
@@ -824,7 +815,18 @@ export {
 } from "./models/record-type-act-web-api-preferences-api.js";
 export { Restriction, restrictionSchema } from "./models/restriction.js";
 export { ShowFor, showForSchema } from "./models/show-for.js";
-export { ShowFor1, showFor1Schema } from "./models/show-for1.js";
+export {
+  ShowForDocumentsGetByGroupEe07Fd6E,
+  showForDocumentsGetByGroupEe07Fd6ESchema,
+} from "./models/show-for-documents-get-by-group-ee07-fd6-e.js";
+export {
+  ShowForHistoryGetByGroupB093613F,
+  showForHistoryGetByGroupB093613FSchema,
+} from "./models/show-for-history-get-by-group-b093613-f.js";
+export {
+  ShowForNotesGetByGroup032215Ff,
+  showForNotesGetByGroup032215FfSchema,
+} from "./models/show-for-notes-get-by-group032215-ff.js";
 export { Status, statusSchema } from "./models/status.js";
 
 export {

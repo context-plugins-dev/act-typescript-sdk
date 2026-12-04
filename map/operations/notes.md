@@ -161,12 +161,12 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `id` | `path` | `string` | yes |
-| `showFor` | `query` | `ShowFor1` | no |
+| `showFor` | `query` | `ShowForNotesGetByGroup032215Ff` | no |
 | `format` | `query` | `Format` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ShowFor1` | `showFor1Schema` | `src/models/show-for1.ts` |
+| `ShowForNotesGetByGroup032215Ff` | `showForNotesGetByGroup032215FfSchema` | `src/models/show-for-notes-get-by-group032215-ff.ts` |
 | `Format` | `formatSchema` | `src/models/format.ts` |
 | `ActWebApiModelsNotesNote` | `actWebApiModelsNotesNoteSchema` | `src/models/act-web-api-models-notes-note.ts` |
 
@@ -289,7 +289,7 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -298,7 +298,7 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
 | `ActWebApiModelsNotesNote` | `actWebApiModelsNotesNoteSchema` | `src/models/act-web-api-models-notes-note.ts` |
 
 ### notesPostDe6D7616
@@ -331,7 +331,7 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -340,7 +340,7 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
 | `ActWebApiModelsNotesNote` | `actWebApiModelsNotesNoteSchema` | `src/models/act-web-api-models-notes-note.ts` |
 
 ### notesPutContactInNoteE698D4D1
@@ -396,7 +396,7 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -405,6 +405,6 @@ Accessor: `client.notes` · Source: `src/resources/notes.ts` · 16 operations ·
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
 | `ActWebApiModelsNotesNote` | `actWebApiModelsNotesNoteSchema` | `src/models/act-web-api-models-notes-note.ts` |
 

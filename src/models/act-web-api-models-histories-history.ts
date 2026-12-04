@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAttachmentsAttachment1Schema,
-  type ActWebApiModelsAttachmentsAttachment1,
-} from "./act-web-api-models-attachments-attachment1.js";
+  actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+} from "./act-web-api-models-attachments-attachment-variant-czfkdr.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -58,7 +58,7 @@ export type ActWebApiModelsHistoriesHistory = {
   /** List a opportunities that are associated to this history entity. */
   opportunities?: ActWebApiModelsOpportunitiesEmbeddedOpportunity[];
   /** Gets the attachment referenced by this history item. */
-  attachment?: ActWebApiModelsAttachmentsAttachment1;
+  attachment?: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -92,7 +92,7 @@ export const actWebApiModelsHistoriesHistorySchema: Schema<ActWebApiModelsHistor
       contacts: s.optional(s.array(s.lazy(() => actWebApiModelsContactsEmbeddedContactSchema))),
       groups: s.optional(s.array(s.lazy(() => actWebApiModelsGroupsEmbeddedGroupSchema))),
       opportunities: s.optional(s.array(s.lazy(() => actWebApiModelsOpportunitiesEmbeddedOpportunitySchema))),
-      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1Schema)),
+      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema)),
       _keysMap: {
         recordManagerId: "recordManagerID",
         createUserId: "createUserID",

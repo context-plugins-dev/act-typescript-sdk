@@ -7,13 +7,13 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAddress1Schema,
-  type ActWebApiModelsAddress1,
-} from "../models/act-web-api-models-address1.js";
+  actWebApiModelsAddressVariantBhwthgSchema,
+  type ActWebApiModelsAddressVariantBhwthg,
+} from "../models/act-web-api-models-address-variant-bhwthg.js";
 import {
-  actWebApiModelsAddress3ActWebApiContactsApiSchema,
-  type ActWebApiModelsAddress3ActWebApiContactsApi,
-} from "../models/act-web-api-models-address3-act-web-api-contacts-api.js";
+  actWebApiModelsAddressVariantHnjfvwSchema,
+  type ActWebApiModelsAddressVariantHnjfvw,
+} from "../models/act-web-api-models-address-variant-hnjfvw.js";
 import {
   actWebApiModelsContactsAccessLevelSchema,
   type ActWebApiModelsContactsAccessLevel,
@@ -937,7 +937,7 @@ export class Contacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3ActWebApiContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -954,7 +954,7 @@ export class Contacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -984,7 +984,7 @@ export class Contacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1079,7 +1079,7 @@ export class Contacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3ActWebApiContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -1096,7 +1096,7 @@ export class Contacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -1126,7 +1126,7 @@ export class Contacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1544,7 +1544,7 @@ export class Contacts {
             {
               name: "businessAddress",
               value: request.businessAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3ActWebApiContactsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantHnjfvwSchema)),
             },
             { name: "businessPhone", value: request.businessPhone, schema: s.optional(s.string()) },
             { name: "businessExtension", value: request.businessExtension, schema: s.optional(s.string()) },
@@ -1561,7 +1561,7 @@ export class Contacts {
             {
               name: "homeAddress",
               value: request.homeAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantBhwthgSchema)),
             },
             { name: "homePhone", value: request.homePhone, schema: s.optional(s.string()) },
             { name: "homeExtension", value: request.homeExtension, schema: s.optional(s.string()) },
@@ -1591,7 +1591,7 @@ export class Contacts {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -2256,7 +2256,7 @@ export namespace Contacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress3ActWebApiContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -2282,7 +2282,7 @@ export namespace Contacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress1;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -2315,7 +2315,7 @@ export namespace Contacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -2414,7 +2414,7 @@ export namespace Contacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress3ActWebApiContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -2440,7 +2440,7 @@ export namespace Contacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress1;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -2473,7 +2473,7 @@ export namespace Contacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -2739,7 +2739,7 @@ export namespace Contacts {
     /** The anniversary of the day on which a person was born. */
     birthday?: Date;
     /** The contact's business address. */
-    businessAddress?: ActWebApiModelsAddress3ActWebApiContactsApi;
+    businessAddress?: ActWebApiModelsAddressVariantHnjfvw;
     /** The contact's business phone number. */
     businessPhone?: string;
     /** The contact's business phone number extension. */
@@ -2765,7 +2765,7 @@ export namespace Contacts {
     /** The contact's fax phone mask format. */
     faxMaskFormat?: string;
     /** The contact's home address. */
-    homeAddress?: ActWebApiModelsAddress1;
+    homeAddress?: ActWebApiModelsAddressVariantBhwthg;
     /** The contact's home phone number. */
     homePhone?: string;
     /** The contact's home phone extension. */
@@ -2798,7 +2798,7 @@ export namespace Contacts {
     quickbooksId?: string;
     /** Nylas contact Id to match record with a contact */
     nylasContactId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;

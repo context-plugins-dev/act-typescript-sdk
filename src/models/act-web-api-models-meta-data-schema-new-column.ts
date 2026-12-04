@@ -1,23 +1,20 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsMetaDataSchemaAssignPicklist1Schema,
-  type ActWebApiModelsMetaDataSchemaAssignPicklist1,
-} from "./act-web-api-models-meta-data-schema-assign-picklist1.js";
+  actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema,
+  type ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf,
+} from "./act-web-api-models-meta-data-schema-assign-picklist-variant-atrbdf.js";
 import {
-  actWebApiModelsMetaDataSchemaFieldBehavior2Schema,
-  type ActWebApiModelsMetaDataSchemaFieldBehavior2,
-} from "./act-web-api-models-meta-data-schema-field-behavior2.js";
-import {
-  type1ActWebApiMetadataInfoApiSchema,
-  type Type1ActWebApiMetadataInfoApi,
-} from "./type1-act-web-api-metadata-info-api.js";
+  actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema,
+  type ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw,
+} from "./act-web-api-models-meta-data-schema-field-behavior-variant-qglvkw.js";
+import { typeYesNoSchema, type TypeYesNo } from "./type-yes-no.js";
 
 export type ActWebApiModelsMetaDataSchemaNewColumn = {
   /** The database column alias or display name. */
   name: string;
   /** The Act! field data type. */
-  type: Type1ActWebApiMetadataInfoApi;
+  type: TypeYesNo;
   /** The size of the data type */
   length?: number;
   /** Precision is the number of digits in a number */
@@ -41,9 +38,9 @@ export type ActWebApiModelsMetaDataSchemaNewColumn = {
   /** Sets up a change event trigger. */
   leaveEvent?: string;
   /** Provides a drop-down list of the items avaiable for this column */
-  picklist?: ActWebApiModelsMetaDataSchemaAssignPicklist1;
+  picklist?: ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf;
   /** Calculated Field */
-  calculated?: ActWebApiModelsMetaDataSchemaFieldBehavior2;
+  calculated?: ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -52,7 +49,7 @@ export const actWebApiModelsMetaDataSchemaNewColumnSchema: Schema<ActWebApiModel
   s.object<ActWebApiModelsMetaDataSchemaNewColumn>(
     {
       name: s.string(),
-      type: type1ActWebApiMetadataInfoApiSchema,
+      type: typeYesNoSchema,
       length: s.optional(s.int()),
       precision: s.optional(s.int()),
       scale: s.optional(s.int()),
@@ -64,8 +61,8 @@ export const actWebApiModelsMetaDataSchemaNewColumnSchema: Schema<ActWebApiModel
       changeEvent: s.optional(s.string()),
       enterEvent: s.optional(s.string()),
       leaveEvent: s.optional(s.string()),
-      picklist: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaAssignPicklist1Schema)),
-      calculated: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaFieldBehavior2Schema)),
+      picklist: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema)),
+      calculated: s.optional(s.lazy(() => actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema)),
     },
     { additionalProperties: s.json() },
   );

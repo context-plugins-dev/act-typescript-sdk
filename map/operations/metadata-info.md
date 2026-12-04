@@ -358,7 +358,7 @@ Accessor: `client.metadataInfo` · Source: `src/resources/metadata-info.ts` · 2
 | --- | --- | --- | --- |
 | `recordType` | `path` | `string` | yes |
 | `name` | `form` | `string` | yes |
-| `type` | `form` | `Type1ActWebApiMetadataInfoApi` | yes |
+| `type` | `form` | `TypeYesNo` | yes |
 | `length` | `form` | `number` | no |
 | `precision` | `form` | `number` | no |
 | `scale` | `form` | `number` | no |
@@ -370,14 +370,14 @@ Accessor: `client.metadataInfo` · Source: `src/resources/metadata-info.ts` · 2
 | `changeEvent` | `form` | `string` | no |
 | `enterEvent` | `form` | `string` | no |
 | `leaveEvent` | `form` | `string` | no |
-| `picklist` | `form` | `ActWebApiModelsMetaDataSchemaAssignPicklist1` | no |
-| `calculated` | `form` | `ActWebApiModelsMetaDataSchemaFieldBehavior2` | no |
+| `picklist` | `form` | `ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf` | no |
+| `calculated` | `form` | `ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `Type1ActWebApiMetadataInfoApi` | `type1ActWebApiMetadataInfoApiSchema` | `src/models/type1-act-web-api-metadata-info-api.ts` |
-| `ActWebApiModelsMetaDataSchemaAssignPicklist1` | `actWebApiModelsMetaDataSchemaAssignPicklist1Schema` | `src/models/act-web-api-models-meta-data-schema-assign-picklist1.ts` |
-| `ActWebApiModelsMetaDataSchemaFieldBehavior2` | `actWebApiModelsMetaDataSchemaFieldBehavior2Schema` | `src/models/act-web-api-models-meta-data-schema-field-behavior2.ts` |
+| `TypeYesNo` | `typeYesNoSchema` | `src/models/type-yes-no.ts` |
+| `ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf` | `actWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfSchema` | `src/models/act-web-api-models-meta-data-schema-assign-picklist-variant-atrbdf.ts` |
+| `ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw` | `actWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwSchema` | `src/models/act-web-api-models-meta-data-schema-field-behavior-variant-qglvkw.ts` |
 | `ActWebApiModelsMetaDataSchemaNewColumn` | `actWebApiModelsMetaDataSchemaNewColumnSchema` | `src/models/act-web-api-models-meta-data-schema-new-column.ts` |
 
 ### metadataInfoPostTable6Abdbd3A

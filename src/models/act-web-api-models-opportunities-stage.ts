@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsOpportunitiesProcess2Schema,
-  type ActWebApiModelsOpportunitiesProcess2,
-} from "./act-web-api-models-opportunities-process2.js";
+  actWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStageSchema,
+  type ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStage,
+} from "./act-web-api-models-opportunities-process-act-web-api-models-opportunities-stage.js";
 
 /**
  * A class describes the stage state of a particular {act.web.api.models.Opportunities.Opportunity}
@@ -21,7 +21,7 @@ export type ActWebApiModelsOpportunitiesStage = {
   /** The order of the stage progresses throw the process lifecycle. */
   number?: number;
   /** Represents the current process for a given opportunity */
-  process?: ActWebApiModelsOpportunitiesProcess2;
+  process?: ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStage;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -34,7 +34,9 @@ export const actWebApiModelsOpportunitiesStageSchema: Schema<ActWebApiModelsOppo
       description: s.optional(s.string()),
       probability: s.optional(s.int()),
       number: s.optional(s.int()),
-      process: s.optional(s.lazy(() => actWebApiModelsOpportunitiesProcess2Schema)),
+      process: s.optional(
+        s.lazy(() => actWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStageSchema),
+      ),
     },
     { additionalProperties: s.json() },
   );

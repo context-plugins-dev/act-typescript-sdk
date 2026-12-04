@@ -336,11 +336,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -455,11 +455,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -579,11 +579,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -4691,8 +4691,8 @@ if (result.ok) {
 | <code>companyId</code> | <code>string</code> | The unique identifier (id) for a given company. |
 | <code>id?</code> | <code>string</code> | The unique identifier (id) for this company. |
 | <code>name?</code> | <code>string</code> | The company's given name. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress2](src/models/act-web-api-models-address2.ts)</code> | The company's business address. |
-| <code>billingAddress?</code> | <code>[ActWebApiModelsAddress3](src/models/act-web-api-models-address3.ts)</code> | The company's billing address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantSuwimi](src/models/act-web-api-models-address-variant-suwimi.ts)</code> | The company's business address. |
+| <code>billingAddress?</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](src/models/act-web-api-models-address-variant-wxdvxv.ts)</code> | The company's billing address. |
 | <code>description?</code> | <code>string</code> | A brief written representation or account of this company. |
 | <code>division?</code> | <code>string</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company. |
 | <code>fax?</code> | <code>string</code> | The company's fax phone number. |
@@ -4712,7 +4712,7 @@ if (result.ok) {
 | <code>referredBy?</code> | <code>string</code> | Mention or allude to. |
 | <code>region?</code> | <code>string</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way. |
 | <code>revenue?</code> | <code>number</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise. |
-| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddress4](src/models/act-web-api-models-address4.ts)</code> | The company's shipping address. |
+| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](src/models/act-web-api-models-address-variant-ubgfaa.ts)</code> | The company's shipping address. |
 | <code>sicCode?</code> | <code>string</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment. |
 | <code>territory?</code> | <code>string</code> | Geographical area. |
 | <code>tickerSymbol?</code> | <code>string</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly. |
@@ -4720,7 +4720,7 @@ if (result.ok) {
 | <code>tollFreeExtension?</code> | <code>string</code> | The company's toll free phone number. |
 | <code>website?</code> | <code>string</code> | The company's website. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -4804,8 +4804,8 @@ if (result.ok) {
 | --- | --- | --- |
 | <code>id?</code> | <code>string</code> | The unique identifier (id) for this company. |
 | <code>name?</code> | <code>string</code> | The company's given name. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress2](src/models/act-web-api-models-address2.ts)</code> | The company's business address. |
-| <code>billingAddress?</code> | <code>[ActWebApiModelsAddress3](src/models/act-web-api-models-address3.ts)</code> | The company's billing address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantSuwimi](src/models/act-web-api-models-address-variant-suwimi.ts)</code> | The company's business address. |
+| <code>billingAddress?</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](src/models/act-web-api-models-address-variant-wxdvxv.ts)</code> | The company's billing address. |
 | <code>description?</code> | <code>string</code> | A brief written representation or account of this company. |
 | <code>division?</code> | <code>string</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company. |
 | <code>fax?</code> | <code>string</code> | The company's fax phone number. |
@@ -4825,7 +4825,7 @@ if (result.ok) {
 | <code>referredBy?</code> | <code>string</code> | Mention or allude to. |
 | <code>region?</code> | <code>string</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way. |
 | <code>revenue?</code> | <code>number</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise. |
-| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddress4](src/models/act-web-api-models-address4.ts)</code> | The company's shipping address. |
+| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](src/models/act-web-api-models-address-variant-ubgfaa.ts)</code> | The company's shipping address. |
 | <code>sicCode?</code> | <code>string</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment. |
 | <code>territory?</code> | <code>string</code> | Geographical area. |
 | <code>tickerSymbol?</code> | <code>string</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly. |
@@ -4833,7 +4833,7 @@ if (result.ok) {
 | <code>tollFreeExtension?</code> | <code>string</code> | The company's toll free phone number. |
 | <code>website?</code> | <code>string</code> | The company's website. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -5431,8 +5431,8 @@ if (result.ok) {
 | <code>companyId</code> | <code>string</code> | The unique identifier (id) for a given company. |
 | <code>id?</code> | <code>string</code> | The unique identifier (id) for this company. |
 | <code>name?</code> | <code>string</code> | The company's given name. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress2](src/models/act-web-api-models-address2.ts)</code> | The company's business address. |
-| <code>billingAddress?</code> | <code>[ActWebApiModelsAddress3](src/models/act-web-api-models-address3.ts)</code> | The company's billing address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantSuwimi](src/models/act-web-api-models-address-variant-suwimi.ts)</code> | The company's business address. |
+| <code>billingAddress?</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](src/models/act-web-api-models-address-variant-wxdvxv.ts)</code> | The company's billing address. |
 | <code>description?</code> | <code>string</code> | A brief written representation or account of this company. |
 | <code>division?</code> | <code>string</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company. |
 | <code>fax?</code> | <code>string</code> | The company's fax phone number. |
@@ -5452,7 +5452,7 @@ if (result.ok) {
 | <code>referredBy?</code> | <code>string</code> | Mention or allude to. |
 | <code>region?</code> | <code>string</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way. |
 | <code>revenue?</code> | <code>number</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise. |
-| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddress4](src/models/act-web-api-models-address4.ts)</code> | The company's shipping address. |
+| <code>shippingAddress?</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](src/models/act-web-api-models-address-variant-ubgfaa.ts)</code> | The company's shipping address. |
 | <code>sicCode?</code> | <code>string</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment. |
 | <code>territory?</code> | <code>string</code> | Geographical area. |
 | <code>tickerSymbol?</code> | <code>string</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly. |
@@ -5460,7 +5460,7 @@ if (result.ok) {
 | <code>tollFreeExtension?</code> | <code>string</code> | The company's toll free phone number. |
 | <code>website?</code> | <code>string</code> | The company's website. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -7906,7 +7906,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](src/models/act-web-api-models-address3-act-web-api-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -7919,7 +7919,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress1](src/models/act-web-api-models-address1.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -7937,7 +7937,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -8054,7 +8054,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](src/models/act-web-api-models-address3-act-web-api-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -8067,7 +8067,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress1](src/models/act-web-api-models-address1.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -8085,7 +8085,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -8801,7 +8801,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](src/models/act-web-api-models-address3-act-web-api-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -8814,7 +8814,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress1](src/models/act-web-api-models-address1.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -8832,7 +8832,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -9775,7 +9775,7 @@ if (result.ok) {
 try {
   const response = await client.customEntities.customEntitiesPost4Be499F1({
     entityName: "some example string",
-    body: { key: {} },
+    body: { key: { key: {} } },
   });
   // TODO: Handle 'response' of type ActWebApiModelsCustomEntity
 } catch (err) {
@@ -9793,7 +9793,7 @@ try {
 
 ```ts
 const result = await client.customEntities
-  .customEntitiesPost4Be499F1({ entityName: "some example string", body: { key: {} } })
+  .customEntitiesPost4Be499F1({ entityName: "some example string", body: { key: { key: {} } } })
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
@@ -9814,7 +9814,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>entityName</code> | <code>string</code> | The name of the custom entity. |
-| <code>body</code> | <code>Record&lt;string, unknown&gt;</code> | The company definition. |
+| <code>body</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | The company definition. |
 
 </dd>
 </dl>
@@ -9860,7 +9860,7 @@ try {
   const response = await client.customEntities.customEntitiesPutE2Ee1D22({
     entityName: "some example string",
     id: "some example string",
-    body: { key: {} },
+    body: { key: { key: {} } },
   });
   // TODO: Handle 'response' of type ActWebApiModelsCustomEntity
 } catch (err) {
@@ -9881,7 +9881,7 @@ const result = await client.customEntities
   .customEntitiesPutE2Ee1D22({
     entityName: "some example string",
     id: "some example string",
-    body: { key: {} },
+    body: { key: { key: {} } },
   })
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
@@ -9904,7 +9904,7 @@ if (result.ok) {
 | --- | --- | --- |
 | <code>entityName</code> | <code>string</code> | The name of the custom entity. |
 | <code>id</code> | <code>string</code> | The unique identifier (id) for a given custom entity. |
-| <code>body</code> | <code>Record&lt;string, unknown&gt;</code> | The company definition. |
+| <code>body</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | The company definition. |
 
 </dd>
 </dl>
@@ -11476,7 +11476,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id</code> | <code>string</code> | The unique identifier (id) for a given group. |
-| <code>showFor?</code> | <code>[ShowFor1](src/models/show-for1.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
+| <code>showFor?</code> | <code>[ShowForDocumentsGetByGroupEe07Fd6E](src/models/show-for-documents-get-by-group-ee07-fd6-e.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
 | <code>format?</code> | <code>[Format](src/models/format.ts)</code> | Specifics different formats that the API can convert the details ((RichText (Default), PlainText, and HyperText). |
 
 </dd>
@@ -11820,7 +11820,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of contacts that are associated to this history entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this history entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this history entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1](src/models/act-web-api-models-attachments-attachment1.ts)</code> | Gets the attachment referenced by this history item. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts)</code> | Gets the attachment referenced by this history item. |
 
 </dd>
 </dl>
@@ -11928,7 +11928,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of contacts that are associated to this history entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this history entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this history entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1](src/models/act-web-api-models-attachments-attachment1.ts)</code> | Gets the attachment referenced by this history item. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts)</code> | Gets the attachment referenced by this history item. |
 
 </dd>
 </dl>
@@ -13587,9 +13587,9 @@ if (result.ok) {
 | <code>isPrivate?</code> | <code>boolean</code> | Indicates elevated security that only the creator/owner has access to this company. |
 | <code>acl?</code> | <code>string</code> | Access Levels |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](src/models/act-web-api-models-address1-act-web-api-groups-api.ts)</code> | The group address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantQsmirv](src/models/act-web-api-models-address-variant-qsmirv.ts)</code> | The group address. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -14078,9 +14078,9 @@ if (result.ok) {
 | <code>isPrivate?</code> | <code>boolean</code> | Indicates elevated security that only the creator/owner has access to this company. |
 | <code>acl?</code> | <code>string</code> | Access Levels |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](src/models/act-web-api-models-address1-act-web-api-groups-api.ts)</code> | The group address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantQsmirv](src/models/act-web-api-models-address-variant-qsmirv.ts)</code> | The group address. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -14680,9 +14680,9 @@ if (result.ok) {
 | <code>isPrivate?</code> | <code>boolean</code> | Indicates elevated security that only the creator/owner has access to this company. |
 | <code>acl?</code> | <code>string</code> | Access Levels |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
-| <code>address?</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](src/models/act-web-api-models-address1-act-web-api-groups-api.ts)</code> | The group address. |
+| <code>address?</code> | <code>[ActWebApiModelsAddressVariantQsmirv](src/models/act-web-api-models-address-variant-qsmirv.ts)</code> | The group address. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -15169,7 +15169,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id</code> | <code>string</code> | The unique identifier (id) for a given contact that is associated with a history item. |
-| <code>showFor?</code> | <code>[ShowFor1](src/models/show-for1.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
+| <code>showFor?</code> | <code>[ShowForHistoryGetByGroupB093613F](src/models/show-for-history-get-by-group-b093613-f.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
 | <code>format?</code> | <code>[Format](src/models/format.ts)</code> | Specifics different formats that the API can convert the details ((RichText (Default), PlainText, and HyperText). |
 
 </dd>
@@ -15514,7 +15514,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of contacts that are associated to this history entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this history entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this history entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1](src/models/act-web-api-models-attachments-attachment1.ts)</code> | Gets the attachment referenced by this history item. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts)</code> | Gets the attachment referenced by this history item. |
 
 </dd>
 </dl>
@@ -15619,7 +15619,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of contacts that are associated to this history entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this history entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this history entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1](src/models/act-web-api-models-attachments-attachment1.ts)</code> | Gets the attachment referenced by this history item. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts)</code> | Gets the attachment referenced by this history item. |
 
 </dd>
 </dl>
@@ -15809,7 +15809,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of contacts that are associated to this history entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this history entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this history entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1](src/models/act-web-api-models-attachments-attachment1.ts)</code> | Gets the attachment referenced by this history item. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts)</code> | Gets the attachment referenced by this history item. |
 
 </dd>
 </dl>
@@ -18252,7 +18252,7 @@ try {
   const response = await client.metadataInfo.metadataInfoPostFieldAd1Fa9C5({
     recordType: "some example string",
     name: "some example string",
-    type: Type1ActWebApiMetadataInfoApi.YesNo,
+    type: TypeYesNo.YesNo,
   });
   // TODO: Handle 'response' of type ActWebApiModelsMetaDataSchemaNewColumn
 } catch (err) {
@@ -18273,7 +18273,7 @@ const result = await client.metadataInfo
   .metadataInfoPostFieldAd1Fa9C5({
     recordType: "some example string",
     name: "some example string",
-    type: Type1ActWebApiMetadataInfoApi.YesNo,
+    type: TypeYesNo.YesNo,
   })
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
@@ -18296,7 +18296,7 @@ if (result.ok) {
 | --- | --- | --- |
 | <code>recordType</code> | <code>string</code> | Specifies the core mutable record types within the ACT! application (Company, Contact, Group, Opportunity, Product or any custom entity name). |
 | <code>name</code> | <code>string</code> | The database column alias or display name. |
-| <code>type</code> | <code>[Type1ActWebApiMetadataInfoApi](src/models/type1-act-web-api-metadata-info-api.ts)</code> | The Act! field data type. |
+| <code>type</code> | <code>[TypeYesNo](src/models/type-yes-no.ts)</code> | The Act! field data type. |
 | <code>length?</code> | <code>number</code> | The size of the data type |
 | <code>precision?</code> | <code>number</code> | Precision is the number of digits in a number |
 | <code>scale?</code> | <code>number</code> | Scale is the number of digits to the right of the decimal point in a number |
@@ -18308,8 +18308,8 @@ if (result.ok) {
 | <code>changeEvent?</code> | <code>string</code> | Sets up a change event trigger. |
 | <code>enterEvent?</code> | <code>string</code> | Sets up a change event trigger. |
 | <code>leaveEvent?</code> | <code>string</code> | Sets up a change event trigger. |
-| <code>picklist?</code> | <code>[ActWebApiModelsMetaDataSchemaAssignPicklist1](src/models/act-web-api-models-meta-data-schema-assign-picklist1.ts)</code> | Provides a drop-down list of the items avaiable for this column |
-| <code>calculated?</code> | <code>[ActWebApiModelsMetaDataSchemaFieldBehavior2](src/models/act-web-api-models-meta-data-schema-field-behavior2.ts)</code> | Calculated Field |
+| <code>picklist?</code> | <code>[ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf](src/models/act-web-api-models-meta-data-schema-assign-picklist-variant-atrbdf.ts)</code> | Provides a drop-down list of the items avaiable for this column |
+| <code>calculated?</code> | <code>[ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw](src/models/act-web-api-models-meta-data-schema-field-behavior-variant-qglvkw.ts)</code> | Calculated Field |
 
 </dd>
 </dl>
@@ -19268,7 +19268,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id</code> | <code>string</code> | The unique identifier (id) for a given group that is associated with a note. |
-| <code>showFor?</code> | <code>[ShowFor1](src/models/show-for1.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
+| <code>showFor?</code> | <code>[ShowForNotesGetByGroup032215Ff](src/models/show-for-notes-get-by-group032215-ff.ts)</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations. |
 | <code>format?</code> | <code>[Format](src/models/format.ts)</code> | Specifics different formats that the API can convert the noteText ((RichText (Default), PlainText, and HyperText). |
 
 </dd>
@@ -19691,7 +19691,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of companies that are associated to this note entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this note entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this note entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 
 </dd>
 </dl>
@@ -19794,7 +19794,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of companies that are associated to this note entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this note entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this note entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 
 </dd>
 </dl>
@@ -19972,7 +19972,7 @@ if (result.ok) {
 | <code>contacts?</code> | <code>[ActWebApiModelsContactsEmbeddedContact](src/models/act-web-api-models-contacts-embedded-contact.ts)[]</code> | List of companies that are associated to this note entity. |
 | <code>groups?</code> | <code>[ActWebApiModelsGroupsEmbeddedGroup](src/models/act-web-api-models-groups-embedded-group.ts)[]</code> | List a groups that are associated to this note entity. |
 | <code>opportunities?</code> | <code>[ActWebApiModelsOpportunitiesEmbeddedOpportunity](src/models/act-web-api-models-opportunities-embedded-opportunity.ts)[]</code> | List a opportunities that are associated to this note entity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment2](src/models/act-web-api-models-attachments-attachment2.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 
 </dd>
 </dl>
@@ -22267,7 +22267,7 @@ if (result.ok) {
 | <code>type?</code> | <code>string</code> | The quantity of opportunity products. |
 | <code>total?</code> | <code>number</code> | The total pricie of the opportunity product (adjusted price * quantity). |
 | <code>isQuickbooksProduct?</code> | <code>boolean</code> | Define is product linked with Quickbooks Product |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -22359,7 +22359,7 @@ if (result.ok) {
 | <code>description?</code> | <code>string</code> | Gets/Sets the description of the stage. |
 | <code>probability?</code> | <code>number</code> | Gets/Sets the probability of the stage. |
 | <code>number?</code> | <code>number</code> | The order of the stage progresses throw the process lifecycle. |
-| <code>process?</code> | <code>[ActWebApiModelsOpportunitiesProcess1](src/models/act-web-api-models-opportunities-process1.ts)</code> | Represents the current process for a given opportunity |
+| <code>process?</code> | <code>[ActWebApiModelsOpportunitiesProcessVariantAziqqt](src/models/act-web-api-models-opportunities-process-variant-aziqqt.ts)</code> | Represents the current process for a given opportunity |
 
 </dd>
 </dl>
@@ -22465,8 +22465,8 @@ if (result.ok) {
 | <code>reason?</code> | <code>string</code> | Describes why the opportunity status changed. |
 | <code>source?</code> | <code>string</code> | Describes the source of the opportunity. |
 | <code>sourceId?</code> | <code>string</code> | The external source id for the opportunity |
-| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStage1](src/models/act-web-api-models-opportunities-stage1.ts)</code> | The stage of the opportunity. |
-| <code>status?</code> | <code>[Status1](src/models/status1.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
+| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts)</code> | The stage of the opportunity. |
+| <code>status?</code> | <code>[StatusOpen](src/models/status-open.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
 | <code>statusName?</code> | <code>string</code> | This displays the opportunity status name (Open, Won, Lost, or inactive). |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
 | <code>totalPerCompany?</code> | <code>number</code> | The average total per associated company. |
@@ -22476,7 +22476,7 @@ if (result.ok) {
 | <code>quickbooksInvoiceId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>relatedEntitiesResolver?</code> | <code>boolean</code> | If true: prevents related entities from serializing. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -22559,7 +22559,7 @@ if (result.ok) {
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>name?</code> | <code>string</code> | The name of the process. |
-| <code>status?</code> | <code>[Status1ActWebApiOpportunitiesApi](src/models/status1-act-web-api-opportunities-api.ts)</code> | - |
+| <code>status?</code> | <code>[StatusVariantHzilgy](src/models/status-variant-hzilgy.ts)</code> | - |
 | <code>description?</code> | <code>string</code> | The description of the process. |
 | <code>stages?</code> | <code>[ActWebApiModelsOpportunitiesStageInfo](src/models/act-web-api-models-opportunities-stage-info.ts)[]</code> | Customized stages for the new process. |
 
@@ -22659,7 +22659,7 @@ if (result.ok) {
 | <code>type?</code> | <code>string</code> | The quantity of opportunity products. |
 | <code>total?</code> | <code>number</code> | The total pricie of the opportunity product (adjusted price * quantity). |
 | <code>isQuickbooksProduct?</code> | <code>boolean</code> | Define is product linked with Quickbooks Product |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -22850,8 +22850,8 @@ if (result.ok) {
 | <code>reason?</code> | <code>string</code> | Describes why the opportunity status changed. |
 | <code>source?</code> | <code>string</code> | Describes the source of the opportunity. |
 | <code>sourceId?</code> | <code>string</code> | The external source id for the opportunity |
-| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStage1](src/models/act-web-api-models-opportunities-stage1.ts)</code> | The stage of the opportunity. |
-| <code>status?</code> | <code>[Status1](src/models/status1.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
+| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts)</code> | The stage of the opportunity. |
+| <code>status?</code> | <code>[StatusOpen](src/models/status-open.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
 | <code>statusName?</code> | <code>string</code> | This displays the opportunity status name (Open, Won, Lost, or inactive). |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
 | <code>totalPerCompany?</code> | <code>number</code> | The average total per associated company. |
@@ -22861,7 +22861,7 @@ if (result.ok) {
 | <code>quickbooksInvoiceId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>relatedEntitiesResolver?</code> | <code>boolean</code> | If true: prevents related entities from serializing. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -23652,7 +23652,7 @@ if (result.ok) {
 | <code>type?</code> | <code>string</code> | The quantity of opportunity products. |
 | <code>total?</code> | <code>number</code> | The total pricie of the opportunity product (adjusted price * quantity). |
 | <code>isQuickbooksProduct?</code> | <code>boolean</code> | Define is product linked with Quickbooks Product |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -23744,7 +23744,7 @@ if (result.ok) {
 | <code>description?</code> | <code>string</code> | Gets/Sets the description of the stage. |
 | <code>probability?</code> | <code>number</code> | Gets/Sets the probability of the stage. |
 | <code>number?</code> | <code>number</code> | The order of the stage progresses throw the process lifecycle. |
-| <code>process?</code> | <code>[ActWebApiModelsOpportunitiesProcess1](src/models/act-web-api-models-opportunities-process1.ts)</code> | Represents the current process for a given opportunity |
+| <code>process?</code> | <code>[ActWebApiModelsOpportunitiesProcessVariantAziqqt](src/models/act-web-api-models-opportunities-process-variant-aziqqt.ts)</code> | Represents the current process for a given opportunity |
 
 </dd>
 </dl>
@@ -23850,8 +23850,8 @@ if (result.ok) {
 | <code>reason?</code> | <code>string</code> | Describes why the opportunity status changed. |
 | <code>source?</code> | <code>string</code> | Describes the source of the opportunity. |
 | <code>sourceId?</code> | <code>string</code> | The external source id for the opportunity |
-| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStage1](src/models/act-web-api-models-opportunities-stage1.ts)</code> | The stage of the opportunity. |
-| <code>status?</code> | <code>[Status1](src/models/status1.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
+| <code>stage?</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts)</code> | The stage of the opportunity. |
+| <code>status?</code> | <code>[StatusOpen](src/models/status-open.ts)</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). |
 | <code>statusName?</code> | <code>string</code> | This displays the opportunity status name (Open, Won, Lost, or inactive). |
 | <code>importDate?</code> | <code>Date</code> (date-time) | This readonly property displays the date that the opportunity was imported into the system. |
 | <code>totalPerCompany?</code> | <code>number</code> | The average total per associated company. |
@@ -23861,7 +23861,7 @@ if (result.ok) {
 | <code>quickbooksInvoiceId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>relatedEntitiesResolver?</code> | <code>boolean</code> | If true: prevents related entities from serializing. |
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -25404,7 +25404,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>secondaryContactsGet5Ae7C09D(request: SecondaryContacts.SecondaryContactsGet5Ae7C09DRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsGet5Ae7C09DError&gt;</code></summary>
+<summary><code>secondaryContactsGet5Ae7C09D(request: SecondaryContacts.SecondaryContactsGet5Ae7C09DRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsGet5Ae7C09DError&gt;</code></summary>
 
 <dl>
 <dd>
@@ -25420,7 +25420,7 @@ try {
     contactId: "some example string",
     id: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } catch (err) {
   // TODO: Handle 'err' of type SecondaryContacts.SecondaryContactsGet5Ae7C09DError, discriminated with 'err.payload.kind'
 }
@@ -25440,7 +25440,7 @@ const result = await client.secondaryContacts
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -25470,12 +25470,12 @@ if (result.ok) {
 
 **Direct**: `await client.secondaryContacts.secondaryContactsGet5Ae7C09D(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: throws <code>[SecondaryContacts.SecondaryContactsGet5Ae7C09DError](src/resources/secondary-contacts.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.secondaryContacts.secondaryContactsGet5Ae7C09D(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsGet5Ae7C09DError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsGet5Ae7C09DError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -25489,7 +25489,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>secondaryContactsGetCd9Bb980(request: SecondaryContacts.SecondaryContactsGetCd9Bb980Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi[], SecondaryContacts.SecondaryContactsGetCd9Bb980Error&gt;</code></summary>
+<summary><code>secondaryContactsGetCd9Bb980(request: SecondaryContacts.SecondaryContactsGetCd9Bb980Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiContactsApi[], SecondaryContacts.SecondaryContactsGetCd9Bb980Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -25504,7 +25504,7 @@ try {
   const response = await client.secondaryContacts.secondaryContactsGetCd9Bb980({
     contactId: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi[]
+  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiContactsApi[]
 } catch (err) {
   // TODO: Handle 'err' of type SecondaryContacts.SecondaryContactsGetCd9Bb980Error, discriminated with 'err.payload.kind'
 }
@@ -25524,7 +25524,7 @@ const result = await client.secondaryContacts
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi[]
+  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiContactsApi[]
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -25553,12 +25553,12 @@ if (result.ok) {
 
 **Direct**: `await client.secondaryContacts.secondaryContactsGetCd9Bb980(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)[]</code>
+- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)[]</code>
 - **OnError**: throws <code>[SecondaryContacts.SecondaryContactsGetCd9Bb980Error](src/resources/secondary-contacts.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.secondaryContacts.secondaryContactsGetCd9Bb980(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi[], SecondaryContacts.SecondaryContactsGetCd9Bb980Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)[]</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiContactsApi[], SecondaryContacts.SecondaryContactsGetCd9Bb980Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)[]</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -25572,7 +25572,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>secondaryContactsPatch29Cc2E85(request: SecondaryContacts.SecondaryContactsPatch29Cc2E85Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPatch29Cc2E85Error&gt;</code></summary>
+<summary><code>secondaryContactsPatch29Cc2E85(request: SecondaryContacts.SecondaryContactsPatch29Cc2E85Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPatch29Cc2E85Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -25588,7 +25588,7 @@ try {
     contactId: "some example string",
     idTemplate: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } catch (err) {
   // TODO: Handle 'err' of type SecondaryContacts.SecondaryContactsPatch29Cc2E85Error, discriminated with 'err.payload.kind'
 }
@@ -25608,7 +25608,7 @@ const result = await client.secondaryContacts
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -25661,7 +25661,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address1-act-web-api-secondary-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -25674,7 +25674,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address2-act-web-api-secondary-contacts-api.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -25692,7 +25692,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -25708,12 +25708,12 @@ if (result.ok) {
 
 **Direct**: `await client.secondaryContacts.secondaryContactsPatch29Cc2E85(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: throws <code>[SecondaryContacts.SecondaryContactsPatch29Cc2E85Error](src/resources/secondary-contacts.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.secondaryContacts.secondaryContactsPatch29Cc2E85(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPatch29Cc2E85Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPatch29Cc2E85Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -25727,7 +25727,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>secondaryContactsPostC7Cbe102(request: SecondaryContacts.SecondaryContactsPostC7Cbe102Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPostC7Cbe102Error&gt;</code></summary>
+<summary><code>secondaryContactsPostC7Cbe102(request: SecondaryContacts.SecondaryContactsPostC7Cbe102Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPostC7Cbe102Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -25742,7 +25742,7 @@ try {
   const response = await client.secondaryContacts.secondaryContactsPostC7Cbe102({
     contactId: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } catch (err) {
   // TODO: Handle 'err' of type SecondaryContacts.SecondaryContactsPostC7Cbe102Error, discriminated with 'err.payload.kind'
 }
@@ -25762,7 +25762,7 @@ const result = await client.secondaryContacts
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -25814,7 +25814,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address1-act-web-api-secondary-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -25827,7 +25827,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address2-act-web-api-secondary-contacts-api.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -25845,7 +25845,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -25861,12 +25861,12 @@ if (result.ok) {
 
 **Direct**: `await client.secondaryContacts.secondaryContactsPostC7Cbe102(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: throws <code>[SecondaryContacts.SecondaryContactsPostC7Cbe102Error](src/resources/secondary-contacts.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.secondaryContacts.secondaryContactsPostC7Cbe102(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPostC7Cbe102Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPostC7Cbe102Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -25964,7 +25964,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>secondaryContactsPut5975Aaf3(request: SecondaryContacts.SecondaryContactsPut5975Aaf3Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPut5975Aaf3Error&gt;</code></summary>
+<summary><code>secondaryContactsPut5975Aaf3(request: SecondaryContacts.SecondaryContactsPut5975Aaf3Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPut5975Aaf3Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -25980,7 +25980,7 @@ try {
     contactId: "some example string",
     idTemplate: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Handle 'response' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } catch (err) {
   // TODO: Handle 'err' of type SecondaryContacts.SecondaryContactsPut5975Aaf3Error, discriminated with 'err.payload.kind'
 }
@@ -26000,7 +26000,7 @@ const result = await client.secondaryContacts
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+  // TODO: Use 'result.value' of type ActWebApiModelsContactsContactActWebApiContactsApi
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -26053,7 +26053,7 @@ if (result.ok) {
 | <code>personalEmailAddress?</code> | <code>string</code> | A unique electronic address that an individual can be contacted. |
 | <code>website?</code> | <code>string</code> | The contact's web site. |
 | <code>birthday?</code> | <code>Date</code> (date-time) | The anniversary of the day on which a person was born. |
-| <code>businessAddress?</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address1-act-web-api-secondary-contacts-api.ts)</code> | The contact's business address. |
+| <code>businessAddress?</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](src/models/act-web-api-models-address-variant-hnjfvw.ts)</code> | The contact's business address. |
 | <code>businessPhone?</code> | <code>string</code> | The contact's business phone number. |
 | <code>businessExtension?</code> | <code>string</code> | The contact's business phone number extension. |
 | <code>businessCountryCode?</code> | <code>number</code> | The contact's business phone country code. |
@@ -26066,7 +26066,7 @@ if (result.ok) {
 | <code>faxExtension?</code> | <code>string</code> | The contact's fax phone number extension. |
 | <code>faxCountryCode?</code> | <code>number</code> | The contact's fax phone country code. |
 | <code>faxMaskFormat?</code> | <code>string</code> | The contact's fax phone mask format. |
-| <code>homeAddress?</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](src/models/act-web-api-models-address2-act-web-api-secondary-contacts-api.ts)</code> | The contact's home address. |
+| <code>homeAddress?</code> | <code>[ActWebApiModelsAddressVariantBhwthg](src/models/act-web-api-models-address-variant-bhwthg.ts)</code> | The contact's home address. |
 | <code>homePhone?</code> | <code>string</code> | The contact's home phone number. |
 | <code>homeExtension?</code> | <code>string</code> | The contact's home phone extension. |
 | <code>homeCountryCode?</code> | <code>number</code> | The contact's home phone country code. |
@@ -26084,7 +26084,7 @@ if (result.ok) {
 | <code>recordManagerId?</code> | <code>string</code> | The record manager. |
 | <code>quickbooksId?</code> | <code>string</code> | Quickbooks external Id to match record with quickbooks contact |
 | <code>nylasContactId?</code> | <code>string</code> | Nylas contact Id to match record with a contact |
-| <code>customFields?</code> | <code>Record&lt;string, unknown&gt;</code> | - |
+| <code>customFields?</code> | <code>Record&lt;string, Record&lt;string, unknown&gt;&gt;</code> | - |
 | <code>created?</code> | <code>Date</code> (date-time) | - |
 | <code>edited?</code> | <code>Date</code> (date-time) | - |
 | <code>editedBy?</code> | <code>string</code> | - |
@@ -26100,12 +26100,12 @@ if (result.ok) {
 
 **Direct**: `await client.secondaryContacts.secondaryContactsPut5975Aaf3(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: throws <code>[SecondaryContacts.SecondaryContactsPut5975Aaf3Error](src/resources/secondary-contacts.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.secondaryContacts.secondaryContactsPut5975Aaf3(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContacts.SecondaryContactsPut5975Aaf3Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-secondary-contacts-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContacts.SecondaryContactsPut5975Aaf3Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsContactsContactActWebApiContactsApi](src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -29529,7 +29529,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>tasksGetRecurringTasks662Bb41B(request?: Tasks.TasksGetRecurringTasks662Bb41BRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[], Tasks.TasksGetRecurringTasks662Bb41BError&gt;</code></summary>
+<summary><code>tasksGetRecurringTasks662Bb41B(request?: Tasks.TasksGetRecurringTasks662Bb41BRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeries[], Tasks.TasksGetRecurringTasks662Bb41BError&gt;</code></summary>
 
 <dl>
 <dd>
@@ -29542,7 +29542,7 @@ if (result.ok) {
 ```ts
 try {
   const response = await client.tasks.tasksGetRecurringTasks662Bb41B();
-  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[]
+  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeries[]
 } catch (err) {
   // TODO: Handle 'err' of type Tasks.TasksGetRecurringTasks662Bb41BError, discriminated with 'err.payload.kind'
 }
@@ -29560,7 +29560,7 @@ try {
 const result = await client.tasks.tasksGetRecurringTasks662Bb41B().asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[]
+  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeries[]
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -29590,12 +29590,12 @@ if (result.ok) {
 
 **Direct**: `await client.tasks.tasksGetRecurringTasks662Bb41B(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)[]</code>
+- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)[]</code>
 - **OnError**: throws <code>[Tasks.TasksGetRecurringTasks662Bb41BError](src/resources/tasks.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.tasks.tasksGetRecurringTasks662Bb41B(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[], Tasks.TasksGetRecurringTasks662Bb41BError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)[]</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeries[], Tasks.TasksGetRecurringTasks662Bb41BError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)[]</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -29609,7 +29609,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>tasksGetRecurringTasks6D8Fb44E(request: Tasks.TasksGetRecurringTasks6D8Fb44ERequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksGetRecurringTasks6D8Fb44EError&gt;</code></summary>
+<summary><code>tasksGetRecurringTasks6D8Fb44E(request: Tasks.TasksGetRecurringTasks6D8Fb44ERequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksGetRecurringTasks6D8Fb44EError&gt;</code></summary>
 
 <dl>
 <dd>
@@ -29622,7 +29622,7 @@ if (result.ok) {
 ```ts
 try {
   const response = await client.tasks.tasksGetRecurringTasks6D8Fb44E({ recurringId: "some example string" });
-  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeries
 } catch (err) {
   // TODO: Handle 'err' of type Tasks.TasksGetRecurringTasks6D8Fb44EError, discriminated with 'err.payload.kind'
 }
@@ -29642,7 +29642,7 @@ const result = await client.tasks
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeries
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -29671,12 +29671,12 @@ if (result.ok) {
 
 **Direct**: `await client.tasks.tasksGetRecurringTasks6D8Fb44E(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: throws <code>[Tasks.TasksGetRecurringTasks6D8Fb44EError](src/resources/tasks.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.tasks.tasksGetRecurringTasks6D8Fb44E(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksGetRecurringTasks6D8Fb44EError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksGetRecurringTasks6D8Fb44EError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -30140,7 +30140,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>tasksPatchRecurringTasksAe95Dd6C(request: Tasks.TasksPatchRecurringTasksAe95Dd6CRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPatchRecurringTasksAe95Dd6CError&gt;</code></summary>
+<summary><code>tasksPatchRecurringTasksAe95Dd6C(request: Tasks.TasksPatchRecurringTasksAe95Dd6CRequest, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPatchRecurringTasksAe95Dd6CError&gt;</code></summary>
 
 <dl>
 <dd>
@@ -30155,7 +30155,7 @@ try {
   const response = await client.tasks.tasksPatchRecurringTasksAe95Dd6C({
     recurringId: "some example string",
   });
-  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeries
 } catch (err) {
   // TODO: Handle 'err' of type Tasks.TasksPatchRecurringTasksAe95Dd6CError, discriminated with 'err.payload.kind'
 }
@@ -30175,7 +30175,7 @@ const result = await client.tasks
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeries
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -30215,11 +30215,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -30245,12 +30245,12 @@ if (result.ok) {
 
 **Direct**: `await client.tasks.tasksPatchRecurringTasksAe95Dd6C(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: throws <code>[Tasks.TasksPatchRecurringTasksAe95Dd6CError](src/resources/tasks.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.tasks.tasksPatchRecurringTasksAe95Dd6C(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPatchRecurringTasksAe95Dd6CError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPatchRecurringTasksAe95Dd6CError&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -30336,11 +30336,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -30385,7 +30385,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>tasksPostRecurringTask6D08C5A4(request?: Tasks.TasksPostRecurringTask6D08C5A4Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPostRecurringTask6D08C5A4Error&gt;</code></summary>
+<summary><code>tasksPostRecurringTask6D08C5A4(request?: Tasks.TasksPostRecurringTask6D08C5A4Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPostRecurringTask6D08C5A4Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -30398,7 +30398,7 @@ if (result.ok) {
 ```ts
 try {
   const response = await client.tasks.tasksPostRecurringTask6D08C5A4();
-  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeries
 } catch (err) {
   // TODO: Handle 'err' of type Tasks.TasksPostRecurringTask6D08C5A4Error, discriminated with 'err.payload.kind'
 }
@@ -30416,7 +30416,7 @@ try {
 const result = await client.tasks.tasksPostRecurringTask6D08C5A4().asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeries
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -30455,11 +30455,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -30485,12 +30485,12 @@ if (result.ok) {
 
 **Direct**: `await client.tasks.tasksPostRecurringTask6D08C5A4(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: throws <code>[Tasks.TasksPostRecurringTask6D08C5A4Error](src/resources/tasks.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.tasks.tasksPostRecurringTask6D08C5A4(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPostRecurringTask6D08C5A4Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPostRecurringTask6D08C5A4Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -30580,11 +30580,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -30700,11 +30700,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -31522,7 +31522,7 @@ if (result.ok) {
 </details>
 
 <details>
-<summary><code>tasksPutRecurringTask0777Aa11(request: Tasks.TasksPutRecurringTask0777Aa11Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPutRecurringTask0777Aa11Error&gt;</code></summary>
+<summary><code>tasksPutRecurringTask0777Aa11(request: Tasks.TasksPutRecurringTask0777Aa11Request, options?: RequestOptions): ApiPromise&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPutRecurringTask0777Aa11Error&gt;</code></summary>
 
 <dl>
 <dd>
@@ -31535,7 +31535,7 @@ if (result.ok) {
 ```ts
 try {
   const response = await client.tasks.tasksPutRecurringTask0777Aa11({ recurringId: "some example string" });
-  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Handle 'response' of type ActWebApiModelsActivitiesActivitySeries
 } catch (err) {
   // TODO: Handle 'err' of type Tasks.TasksPutRecurringTask0777Aa11Error, discriminated with 'err.payload.kind'
 }
@@ -31555,7 +31555,7 @@ const result = await client.tasks
   .asApiResult();
 // TODO: Use 'result.status' and 'result.headers' to read the raw response status and headers
 if (result.ok) {
-  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+  // TODO: Use 'result.value' of type ActWebApiModelsActivitiesActivitySeries
 } else {
   // TODO: Handle 'result', discriminated with 'result.payload.kind'
 }
@@ -31595,11 +31595,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |
@@ -31625,12 +31625,12 @@ if (result.ok) {
 
 **Direct**: `await client.tasks.tasksPutRecurringTask0777Aa11(request)`
 
-- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: throws <code>[Tasks.TasksPutRecurringTask0777Aa11Error](src/resources/tasks.ts)</code>, with `err.payload` discriminated on `kind`
 
 **As ApiResult**: `await client.tasks.tasksPutRecurringTask0777Aa11(request).asApiResult()`
 
-- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, Tasks.TasksPutRecurringTask0777Aa11Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](src/models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.ts)</code>
+- **OnSuccess**: <code>[ApiResult](src/core/api-promise.ts)&lt;ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPutRecurringTask0777Aa11Error&gt;</code>, with `result.value` of type <code>[ActWebApiModelsActivitiesActivitySeries](src/models/act-web-api-models-activities-activity-series.ts)</code>
 - **OnError**: `result.payload` discriminated on `kind`, with `result.message`
 
 **Thrown**: <code>[ActError](src/core/errors.ts)</code> on any operational failure — a caller abort and a programmer error stay outside the family and reach you raw
@@ -31879,11 +31879,11 @@ if (result.ok) {
 | <code>activityPriorityName?</code> | <code>string</code> | Displays the priority of the activity. |
 | <code>activityTypeId?</code> | <code>number</code> | Displays the type of the activity. |
 | <code>activityTypeName?</code> | <code>string</code> | Displays the type of the activity. |
-| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](src/models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.ts)</code> | Gets the attachment referenced by this note. |
+| <code>attachment?</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts)</code> | Gets the attachment referenced by this note. |
 | <code>bannerColor?</code> | <code>string</code> | The banner color. |
 | <code>details?</code> | <code>string</code> | Additional detailed information about the activity. |
 | <code>subject?</code> | <code>string</code> | A description of the action to be completed. |
-| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](src/models/act-web-api-models-activities-recur-spec2.ts)</code> | The recurrence pattern for the activity. |
+| <code>recurSpec?</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts)</code> | The recurrence pattern for the activity. |
 | <code>created?</code> | <code>Date</code> (date-time) | The date and time the activity was created. |
 | <code>edited?</code> | <code>Date</code> (date-time) | The date and time the activity was last updated. |
 | <code>scheduledById?</code> | <code>string</code> | The id of the activity's organizer. |

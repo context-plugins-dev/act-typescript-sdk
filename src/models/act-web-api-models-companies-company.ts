@@ -1,17 +1,17 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAddress2Schema,
-  type ActWebApiModelsAddress2,
-} from "./act-web-api-models-address2.js";
+  actWebApiModelsAddressVariantSuwimiSchema,
+  type ActWebApiModelsAddressVariantSuwimi,
+} from "./act-web-api-models-address-variant-suwimi.js";
 import {
-  actWebApiModelsAddress3Schema,
-  type ActWebApiModelsAddress3,
-} from "./act-web-api-models-address3.js";
+  actWebApiModelsAddressVariantUbgfaaSchema,
+  type ActWebApiModelsAddressVariantUbgfaa,
+} from "./act-web-api-models-address-variant-ubgfaa.js";
 import {
-  actWebApiModelsAddress4Schema,
-  type ActWebApiModelsAddress4,
-} from "./act-web-api-models-address4.js";
+  actWebApiModelsAddressVariantWxdvxvSchema,
+  type ActWebApiModelsAddressVariantWxdvxv,
+} from "./act-web-api-models-address-variant-wxdvxv.js";
 
 /** A company is any entity that engages in business. */
 export type ActWebApiModelsCompaniesCompany = {
@@ -20,9 +20,9 @@ export type ActWebApiModelsCompaniesCompany = {
   /** The company's given name. */
   name?: string;
   /** The company's business address. */
-  address?: ActWebApiModelsAddress2;
+  address?: ActWebApiModelsAddressVariantSuwimi;
   /** The company's billing address. */
-  billingAddress?: ActWebApiModelsAddress3;
+  billingAddress?: ActWebApiModelsAddressVariantWxdvxv;
   /** A brief written representation or account of this company. */
   description?: string;
   /**
@@ -76,7 +76,7 @@ export type ActWebApiModelsCompaniesCompany = {
    */
   revenue?: number;
   /** The company's shipping address. */
-  shippingAddress?: ActWebApiModelsAddress4;
+  shippingAddress?: ActWebApiModelsAddressVariantUbgfaa;
   /**
    * Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the
    * U.S. government to business establishments to identify the primary business of the
@@ -98,7 +98,7 @@ export type ActWebApiModelsCompaniesCompany = {
   website?: string;
   /** The record manager. */
   recordManagerId?: string;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -112,8 +112,8 @@ export const actWebApiModelsCompaniesCompanySchema: Schema<ActWebApiModelsCompan
     {
       id: s.optional(s.string()),
       name: s.optional(s.string()),
-      address: s.optional(s.lazy(() => actWebApiModelsAddress2Schema)),
-      billingAddress: s.optional(s.lazy(() => actWebApiModelsAddress3Schema)),
+      address: s.optional(s.lazy(() => actWebApiModelsAddressVariantSuwimiSchema)),
+      billingAddress: s.optional(s.lazy(() => actWebApiModelsAddressVariantWxdvxvSchema)),
       description: s.optional(s.string()),
       division: s.optional(s.string()),
       fax: s.optional(s.string()),
@@ -133,7 +133,7 @@ export const actWebApiModelsCompaniesCompanySchema: Schema<ActWebApiModelsCompan
       referredBy: s.optional(s.string()),
       region: s.optional(s.string()),
       revenue: s.optional(s.float64()),
-      shippingAddress: s.optional(s.lazy(() => actWebApiModelsAddress4Schema)),
+      shippingAddress: s.optional(s.lazy(() => actWebApiModelsAddressVariantUbgfaaSchema)),
       sicCode: s.optional(s.string()),
       territory: s.optional(s.string()),
       tickerSymbol: s.optional(s.string()),
@@ -141,7 +141,7 @@ export const actWebApiModelsCompaniesCompanySchema: Schema<ActWebApiModelsCompan
       tollFreeExtension: s.optional(s.string()),
       website: s.optional(s.string()),
       recordManagerId: s.optional(s.string()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

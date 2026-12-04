@@ -157,7 +157,11 @@ export class CustomEntities {
         pathParams: [{ name: "entityName", value: request.entityName, schema: s.string() }],
         query: [],
         headers: [{ name: "Idempotency-Key", value: uuid(), schema: s.string() }],
-        body: { kind: "json", value: request.body, schema: s.record(s.string(), s.unknown()) },
+        body: {
+          kind: "json",
+          value: request.body,
+          schema: s.record(s.string(), s.record(s.string(), s.unknown())),
+        },
       },
       {
         success: { kind: "json", schema: actWebApiModelsCustomEntitySchema },
@@ -195,7 +199,11 @@ export class CustomEntities {
         ],
         query: [],
         headers: [{ name: "Idempotency-Key", value: uuid(), schema: s.string() }],
-        body: { kind: "json", value: request.body, schema: s.record(s.string(), s.unknown()) },
+        body: {
+          kind: "json",
+          value: request.body,
+          schema: s.record(s.string(), s.record(s.string(), s.unknown())),
+        },
       },
       {
         success: { kind: "json", schema: actWebApiModelsCustomEntitySchema },
@@ -276,7 +284,7 @@ export namespace CustomEntities {
     /** The name of the custom entity. */
     entityName: string;
     /** The company definition. */
-    body: Record<string, unknown>;
+    body: Record<string, Record<string, unknown>>;
   };
 
   export class CustomEntitiesPost4Be499F1Error extends ApiError {
@@ -301,7 +309,7 @@ export namespace CustomEntities {
     /** The unique identifier (id) for a given custom entity. */
     id: string;
     /** The company definition. */
-    body: Record<string, unknown>;
+    body: Record<string, Record<string, unknown>>;
   };
 
   export class CustomEntitiesPutE2Ee1D22Error extends ApiError {

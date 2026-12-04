@@ -15,9 +15,9 @@ import {
   type ActWebApiModelsActivitiesActivityPriority,
 } from "../models/act-web-api-models-activities-activity-priority.js";
 import {
-  actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema,
-  type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-} from "../models/act-web-api-models-activities-activity-series-act-web-api-tasks-api.js";
+  actWebApiModelsActivitiesActivitySeriesSchema,
+  type ActWebApiModelsActivitiesActivitySeries,
+} from "../models/act-web-api-models-activities-activity-series.js";
 import {
   actWebApiModelsActivitiesAlarmedActivityChangesSchema,
   type ActWebApiModelsActivitiesAlarmedActivityChanges,
@@ -35,13 +35,13 @@ import {
   type ActWebApiModelsActivitiesEmbededActivityContact,
 } from "../models/act-web-api-models-activities-embeded-activity-contact.js";
 import {
-  actWebApiModelsActivitiesRecurSpec2Schema,
-  type ActWebApiModelsActivitiesRecurSpec2,
-} from "../models/act-web-api-models-activities-recur-spec2.js";
+  actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema,
+  type ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+} from "../models/act-web-api-models-activities-recur-spec-variant-vdwzqe.js";
 import {
-  actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema,
-  type ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi,
-} from "../models/act-web-api-models-attachments-attachment1-act-web-api-tasks-api.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "../models/act-web-api-models-attachments-attachment-variant-evjgva.js";
 import {
   actWebApiModelsCompaniesEmbeddedCompanySchema,
   type ActWebApiModelsCompaniesEmbeddedCompany,
@@ -482,10 +482,7 @@ export class Tasks {
   tasksGetRecurringTasks662Bb41B(
     request: Tasks.TasksGetRecurringTasks662Bb41BRequest = {},
     options?: RequestOptions,
-  ): ApiPromise<
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi[],
-    Tasks.TasksGetRecurringTasks662Bb41BError
-  > {
+  ): ApiPromise<ActWebApiModelsActivitiesActivitySeries[], Tasks.TasksGetRecurringTasks662Bb41BError> {
     return this.#rawClient.execute(
       {
         method: "GET",
@@ -507,7 +504,7 @@ export class Tasks {
       {
         success: {
           kind: "json",
-          schema: s.array(s.lazy(() => actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema)),
+          schema: s.array(s.lazy(() => actWebApiModelsActivitiesActivitySeriesSchema)),
         },
         errorFactory: Tasks.TasksGetRecurringTasks662Bb41BError,
       },
@@ -531,10 +528,7 @@ export class Tasks {
   tasksGetRecurringTasks6D8Fb44E(
     request: Tasks.TasksGetRecurringTasks6D8Fb44ERequest,
     options?: RequestOptions,
-  ): ApiPromise<
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-    Tasks.TasksGetRecurringTasks6D8Fb44EError
-  > {
+  ): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksGetRecurringTasks6D8Fb44EError> {
     return this.#rawClient.execute(
       {
         method: "GET",
@@ -546,7 +540,7 @@ export class Tasks {
         body: { kind: "empty" },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema },
+        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesSchema },
         errorFactory: Tasks.TasksGetRecurringTasks6D8Fb44EError,
       },
       options,
@@ -792,10 +786,7 @@ export class Tasks {
   tasksPatchRecurringTasksAe95Dd6C(
     request: Tasks.TasksPatchRecurringTasksAe95Dd6CRequest,
     options?: RequestOptions,
-  ): ApiPromise<
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-    Tasks.TasksPatchRecurringTasksAe95Dd6CError
-  > {
+  ): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPatchRecurringTasksAe95Dd6CError> {
     return this.#rawClient.execute(
       {
         method: "PATCH",
@@ -836,7 +827,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -844,7 +835,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -892,7 +883,7 @@ export class Tasks {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema },
+        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesSchema },
         errorFactory: Tasks.TasksPatchRecurringTasksAe95Dd6CError,
       },
       options,
@@ -957,7 +948,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -965,7 +956,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1036,10 +1027,7 @@ export class Tasks {
   tasksPostRecurringTask6D08C5A4(
     request: Tasks.TasksPostRecurringTask6D08C5A4Request = {},
     options?: RequestOptions,
-  ): ApiPromise<
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-    Tasks.TasksPostRecurringTask6D08C5A4Error
-  > {
+  ): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPostRecurringTask6D08C5A4Error> {
     return this.#rawClient.execute(
       {
         method: "POST",
@@ -1080,7 +1068,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -1088,7 +1076,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1136,7 +1124,7 @@ export class Tasks {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema },
+        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesSchema },
         errorFactory: Tasks.TasksPostRecurringTask6D08C5A4Error,
       },
       options,
@@ -1204,7 +1192,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -1212,7 +1200,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1325,7 +1313,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -1333,7 +1321,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1804,10 +1792,7 @@ export class Tasks {
   tasksPutRecurringTask0777Aa11(
     request: Tasks.TasksPutRecurringTask0777Aa11Request,
     options?: RequestOptions,
-  ): ApiPromise<
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-    Tasks.TasksPutRecurringTask0777Aa11Error
-  > {
+  ): ApiPromise<ActWebApiModelsActivitiesActivitySeries, Tasks.TasksPutRecurringTask0777Aa11Error> {
     return this.#rawClient.execute(
       {
         method: "PUT",
@@ -1848,7 +1833,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -1856,7 +1841,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1904,7 +1889,7 @@ export class Tasks {
         },
       },
       {
-        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesActWebApiTasksApiSchema },
+        success: { kind: "json", schema: actWebApiModelsActivitiesActivitySeriesSchema },
         errorFactory: Tasks.TasksPutRecurringTask0777Aa11Error,
       },
       options,
@@ -2048,7 +2033,7 @@ export class Tasks {
             {
               name: "attachment",
               value: request.attachment,
-              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
             },
             { name: "bannerColor", value: request.bannerColor, schema: s.optional(s.string()) },
             { name: "details", value: request.details, schema: s.optional(s.string()) },
@@ -2056,7 +2041,7 @@ export class Tasks {
             {
               name: "recurSpec",
               value: request.recurSpec,
-              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpec2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema)),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -2560,7 +2545,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -2568,7 +2553,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -2690,7 +2675,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -2698,7 +2683,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -2807,7 +2792,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -2815,7 +2800,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -2937,7 +2922,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -2945,7 +2930,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -3065,7 +3050,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -3073,7 +3058,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -3385,7 +3370,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -3393,7 +3378,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */
@@ -3560,7 +3545,7 @@ export namespace Tasks {
     /** Displays the type of the activity. */
     activityTypeName?: string;
     /** Gets the attachment referenced by this note. */
-    attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+    attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
     /** The banner color. */
     bannerColor?: string;
     /** Additional detailed information about the activity. */
@@ -3568,7 +3553,7 @@ export namespace Tasks {
     /** A description of the action to be completed. */
     subject?: string;
     /** The recurrence pattern for the activity. */
-    recurSpec?: ActWebApiModelsActivitiesRecurSpec2;
+    recurSpec?: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe;
     /** The date and time the activity was created. */
     created?: Date;
     /** The date and time the activity was last updated. */

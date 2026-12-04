@@ -445,7 +445,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `personalEmailAddress` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `birthday` | `form` | — | `Date` (date-time) | no |
-| `businessAddress` | `form` | — | `ActWebApiModelsAddress3ActWebApiContactsApi` | no |
+| `businessAddress` | `form` | — | `ActWebApiModelsAddressVariantHnjfvw` | no |
 | `businessPhone` | `form` | — | `string` | no |
 | `businessExtension` | `form` | — | `string` | no |
 | `businessCountryCode` | `form` | — | `number` | no |
@@ -458,7 +458,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `faxExtension` | `form` | — | `string` | no |
 | `faxCountryCode` | `form` | — | `number` | no |
 | `faxMaskFormat` | `form` | — | `string` | no |
-| `homeAddress` | `form` | — | `ActWebApiModelsAddress1` | no |
+| `homeAddress` | `form` | — | `ActWebApiModelsAddressVariantBhwthg` | no |
 | `homePhone` | `form` | — | `string` | no |
 | `homeExtension` | `form` | — | `string` | no |
 | `homeCountryCode` | `form` | — | `number` | no |
@@ -476,7 +476,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
 | `quickbooksId` | `form` | — | `string` | no |
 | `nylasContactId` | `form` | — | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -485,8 +485,8 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `PhoneFormat` | `phoneFormatSchema` | `src/models/phone-format.ts` |
-| `ActWebApiModelsAddress3ActWebApiContactsApi` | `actWebApiModelsAddress3ActWebApiContactsApiSchema` | `src/models/act-web-api-models-address3-act-web-api-contacts-api.ts` |
-| `ActWebApiModelsAddress1` | `actWebApiModelsAddress1Schema` | `src/models/act-web-api-models-address1.ts` |
+| `ActWebApiModelsAddressVariantHnjfvw` | `actWebApiModelsAddressVariantHnjfvwSchema` | `src/models/act-web-api-models-address-variant-hnjfvw.ts` |
+| `ActWebApiModelsAddressVariantBhwthg` | `actWebApiModelsAddressVariantBhwthgSchema` | `src/models/act-web-api-models-address-variant-bhwthg.ts` |
 | `ActWebApiModelsContactsContactActWebApiContactsApi` | `actWebApiModelsContactsContactActWebApiContactsApiSchema` | `src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts` |
 
 ### contactsPostContact03914590
@@ -539,7 +539,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `personalEmailAddress` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `birthday` | `form` | — | `Date` (date-time) | no |
-| `businessAddress` | `form` | — | `ActWebApiModelsAddress3ActWebApiContactsApi` | no |
+| `businessAddress` | `form` | — | `ActWebApiModelsAddressVariantHnjfvw` | no |
 | `businessPhone` | `form` | — | `string` | no |
 | `businessExtension` | `form` | — | `string` | no |
 | `businessCountryCode` | `form` | — | `number` | no |
@@ -552,7 +552,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `faxExtension` | `form` | — | `string` | no |
 | `faxCountryCode` | `form` | — | `number` | no |
 | `faxMaskFormat` | `form` | — | `string` | no |
-| `homeAddress` | `form` | — | `ActWebApiModelsAddress1` | no |
+| `homeAddress` | `form` | — | `ActWebApiModelsAddressVariantBhwthg` | no |
 | `homePhone` | `form` | — | `string` | no |
 | `homeExtension` | `form` | — | `string` | no |
 | `homeCountryCode` | `form` | — | `number` | no |
@@ -570,7 +570,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
 | `quickbooksId` | `form` | — | `string` | no |
 | `nylasContactId` | `form` | — | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -579,8 +579,8 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `PhoneFormat` | `phoneFormatSchema` | `src/models/phone-format.ts` |
-| `ActWebApiModelsAddress3ActWebApiContactsApi` | `actWebApiModelsAddress3ActWebApiContactsApiSchema` | `src/models/act-web-api-models-address3-act-web-api-contacts-api.ts` |
-| `ActWebApiModelsAddress1` | `actWebApiModelsAddress1Schema` | `src/models/act-web-api-models-address1.ts` |
+| `ActWebApiModelsAddressVariantHnjfvw` | `actWebApiModelsAddressVariantHnjfvwSchema` | `src/models/act-web-api-models-address-variant-hnjfvw.ts` |
+| `ActWebApiModelsAddressVariantBhwthg` | `actWebApiModelsAddressVariantBhwthgSchema` | `src/models/act-web-api-models-address-variant-bhwthg.ts` |
 | `ActWebApiModelsContactsContactActWebApiContactsApi` | `actWebApiModelsContactsContactActWebApiContactsApiSchema` | `src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts` |
 
 ### contactsPutAssociatedContactsToCompany621Af2E3
@@ -795,7 +795,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `personalEmailAddress` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `birthday` | `form` | — | `Date` (date-time) | no |
-| `businessAddress` | `form` | — | `ActWebApiModelsAddress3ActWebApiContactsApi` | no |
+| `businessAddress` | `form` | — | `ActWebApiModelsAddressVariantHnjfvw` | no |
 | `businessPhone` | `form` | — | `string` | no |
 | `businessExtension` | `form` | — | `string` | no |
 | `businessCountryCode` | `form` | — | `number` | no |
@@ -808,7 +808,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `faxExtension` | `form` | — | `string` | no |
 | `faxCountryCode` | `form` | — | `number` | no |
 | `faxMaskFormat` | `form` | — | `string` | no |
-| `homeAddress` | `form` | — | `ActWebApiModelsAddress1` | no |
+| `homeAddress` | `form` | — | `ActWebApiModelsAddressVariantBhwthg` | no |
 | `homePhone` | `form` | — | `string` | no |
 | `homeExtension` | `form` | — | `string` | no |
 | `homeCountryCode` | `form` | — | `number` | no |
@@ -826,7 +826,7 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
 | `quickbooksId` | `form` | — | `string` | no |
 | `nylasContactId` | `form` | — | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -835,8 +835,8 @@ Accessor: `client.contacts` · Source: `src/resources/contacts.ts` · 33 operati
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `PhoneFormat` | `phoneFormatSchema` | `src/models/phone-format.ts` |
-| `ActWebApiModelsAddress3ActWebApiContactsApi` | `actWebApiModelsAddress3ActWebApiContactsApiSchema` | `src/models/act-web-api-models-address3-act-web-api-contacts-api.ts` |
-| `ActWebApiModelsAddress1` | `actWebApiModelsAddress1Schema` | `src/models/act-web-api-models-address1.ts` |
+| `ActWebApiModelsAddressVariantHnjfvw` | `actWebApiModelsAddressVariantHnjfvwSchema` | `src/models/act-web-api-models-address-variant-hnjfvw.ts` |
+| `ActWebApiModelsAddressVariantBhwthg` | `actWebApiModelsAddressVariantBhwthgSchema` | `src/models/act-web-api-models-address-variant-bhwthg.ts` |
 | `ActWebApiModelsContactsContactActWebApiContactsApi` | `actWebApiModelsContactsContactActWebApiContactsApiSchema` | `src/models/act-web-api-models-contacts-contact-act-web-api-contacts-api.ts` |
 
 ### contactsPutDuplicateContacts5Bfa5E9A

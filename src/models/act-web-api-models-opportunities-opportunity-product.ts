@@ -33,7 +33,7 @@ export type ActWebApiModelsOpportunitiesOpportunityProduct = {
   total?: number;
   /** Define is product linked with Quickbooks Product */
   isQuickbooksProduct?: boolean;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -60,7 +60,7 @@ export const actWebApiModelsOpportunitiesOpportunityProductSchema: Schema<ActWeb
       type: s.optional(s.string()),
       total: s.optional(s.float64()),
       isQuickbooksProduct: s.optional(s.boolean()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

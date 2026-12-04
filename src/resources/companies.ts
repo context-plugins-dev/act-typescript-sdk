@@ -7,17 +7,17 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAddress2Schema,
-  type ActWebApiModelsAddress2,
-} from "../models/act-web-api-models-address2.js";
+  actWebApiModelsAddressVariantSuwimiSchema,
+  type ActWebApiModelsAddressVariantSuwimi,
+} from "../models/act-web-api-models-address-variant-suwimi.js";
 import {
-  actWebApiModelsAddress3Schema,
-  type ActWebApiModelsAddress3,
-} from "../models/act-web-api-models-address3.js";
+  actWebApiModelsAddressVariantUbgfaaSchema,
+  type ActWebApiModelsAddressVariantUbgfaa,
+} from "../models/act-web-api-models-address-variant-ubgfaa.js";
 import {
-  actWebApiModelsAddress4Schema,
-  type ActWebApiModelsAddress4,
-} from "../models/act-web-api-models-address4.js";
+  actWebApiModelsAddressVariantWxdvxvSchema,
+  type ActWebApiModelsAddressVariantWxdvxv,
+} from "../models/act-web-api-models-address-variant-wxdvxv.js";
 import {
   actWebApiModelsCompaniesCompanySchema,
   type ActWebApiModelsCompaniesCompany,
@@ -614,12 +614,12 @@ export class Companies {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantSuwimiSchema)),
             },
             {
               name: "billingAddress",
               value: request.billingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantWxdvxvSchema)),
             },
             { name: "description", value: request.description, schema: s.optional(s.string()) },
             { name: "division", value: request.division, schema: s.optional(s.string()) },
@@ -643,7 +643,7 @@ export class Companies {
             {
               name: "shippingAddress",
               value: request.shippingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress4Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantUbgfaaSchema)),
             },
             { name: "sicCode", value: request.sicCode, schema: s.optional(s.string()) },
             { name: "territory", value: request.territory, schema: s.optional(s.string()) },
@@ -655,7 +655,7 @@ export class Companies {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -705,12 +705,12 @@ export class Companies {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantSuwimiSchema)),
             },
             {
               name: "billingAddress",
               value: request.billingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantWxdvxvSchema)),
             },
             { name: "description", value: request.description, schema: s.optional(s.string()) },
             { name: "division", value: request.division, schema: s.optional(s.string()) },
@@ -734,7 +734,7 @@ export class Companies {
             {
               name: "shippingAddress",
               value: request.shippingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress4Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantUbgfaaSchema)),
             },
             { name: "sicCode", value: request.sicCode, schema: s.optional(s.string()) },
             { name: "territory", value: request.territory, schema: s.optional(s.string()) },
@@ -746,7 +746,7 @@ export class Companies {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1052,12 +1052,12 @@ export class Companies {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress2Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantSuwimiSchema)),
             },
             {
               name: "billingAddress",
               value: request.billingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress3Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantWxdvxvSchema)),
             },
             { name: "description", value: request.description, schema: s.optional(s.string()) },
             { name: "division", value: request.division, schema: s.optional(s.string()) },
@@ -1081,7 +1081,7 @@ export class Companies {
             {
               name: "shippingAddress",
               value: request.shippingAddress,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress4Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantUbgfaaSchema)),
             },
             { name: "sicCode", value: request.sicCode, schema: s.optional(s.string()) },
             { name: "territory", value: request.territory, schema: s.optional(s.string()) },
@@ -1093,7 +1093,7 @@ export class Companies {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1389,9 +1389,9 @@ export namespace Companies {
     /** The company's given name. */
     name?: string;
     /** The company's business address. */
-    address?: ActWebApiModelsAddress2;
+    address?: ActWebApiModelsAddressVariantSuwimi;
     /** The company's billing address. */
-    billingAddress?: ActWebApiModelsAddress3;
+    billingAddress?: ActWebApiModelsAddressVariantWxdvxv;
     /** A brief written representation or account of this company. */
     description?: string;
     /**
@@ -1447,7 +1447,7 @@ export namespace Companies {
      */
     revenue?: number;
     /** The company's shipping address. */
-    shippingAddress?: ActWebApiModelsAddress4;
+    shippingAddress?: ActWebApiModelsAddressVariantUbgfaa;
     /**
      * Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the
      * U.S. government to business establishments to identify the primary business of the
@@ -1469,7 +1469,7 @@ export namespace Companies {
     website?: string;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -1498,9 +1498,9 @@ export namespace Companies {
     /** The company's given name. */
     name?: string;
     /** The company's business address. */
-    address?: ActWebApiModelsAddress2;
+    address?: ActWebApiModelsAddressVariantSuwimi;
     /** The company's billing address. */
-    billingAddress?: ActWebApiModelsAddress3;
+    billingAddress?: ActWebApiModelsAddressVariantWxdvxv;
     /** A brief written representation or account of this company. */
     description?: string;
     /**
@@ -1556,7 +1556,7 @@ export namespace Companies {
      */
     revenue?: number;
     /** The company's shipping address. */
-    shippingAddress?: ActWebApiModelsAddress4;
+    shippingAddress?: ActWebApiModelsAddressVariantUbgfaa;
     /**
      * Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the
      * U.S. government to business establishments to identify the primary business of the
@@ -1578,7 +1578,7 @@ export namespace Companies {
     website?: string;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -1754,9 +1754,9 @@ export namespace Companies {
     /** The company's given name. */
     name?: string;
     /** The company's business address. */
-    address?: ActWebApiModelsAddress2;
+    address?: ActWebApiModelsAddressVariantSuwimi;
     /** The company's billing address. */
-    billingAddress?: ActWebApiModelsAddress3;
+    billingAddress?: ActWebApiModelsAddressVariantWxdvxv;
     /** A brief written representation or account of this company. */
     description?: string;
     /**
@@ -1812,7 +1812,7 @@ export namespace Companies {
      */
     revenue?: number;
     /** The company's shipping address. */
-    shippingAddress?: ActWebApiModelsAddress4;
+    shippingAddress?: ActWebApiModelsAddressVariantUbgfaa;
     /**
      * Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the
      * U.S. government to business establishments to identify the primary business of the
@@ -1834,7 +1834,7 @@ export namespace Companies {
     website?: string;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;

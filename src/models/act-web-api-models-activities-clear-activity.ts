@@ -1,18 +1,18 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema,
-  type ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi,
-} from "./act-web-api-models-attachments-attachment1-act-web-api-tasks-api.js";
+  actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema,
+  type ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+} from "./act-web-api-models-attachments-attachment-variant-evjgva.js";
 import {
-  actWebApiModelsHistoriesHistoryType1Schema,
-  type ActWebApiModelsHistoriesHistoryType1,
-} from "./act-web-api-models-histories-history-type1.js";
+  actWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivitySchema,
+  type ActWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivity,
+} from "./act-web-api-models-histories-history-type-act-web-api-models-activities-clear-activity.js";
 
 /** Creates a history when clearing an activity */
 export type ActWebApiModelsActivitiesClearActivity = {
   /** Provides information about the history event. */
-  historyType?: ActWebApiModelsHistoriesHistoryType1;
+  historyType?: ActWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivity;
   /** The time the activity is to begin. */
   startTime: Date;
   /** The time the activity is to end. */
@@ -26,7 +26,7 @@ export type ActWebApiModelsActivitiesClearActivity = {
   /** Indicates elevated security that only the creator/owner has access to this activity. */
   isPrivate?: boolean;
   /** Gets the attachment referenced by this note. */
-  attachment?: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi;
+  attachment?: ActWebApiModelsAttachmentsAttachmentVariantEvjgva;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -34,14 +34,16 @@ export type ActWebApiModelsActivitiesClearActivity = {
 export const actWebApiModelsActivitiesClearActivitySchema: Schema<ActWebApiModelsActivitiesClearActivity> =
   s.object<ActWebApiModelsActivitiesClearActivity>(
     {
-      historyType: s.optional(s.lazy(() => actWebApiModelsHistoriesHistoryType1Schema)),
+      historyType: s.optional(
+        s.lazy(() => actWebApiModelsHistoriesHistoryTypeActWebApiModelsActivitiesClearActivitySchema),
+      ),
       startTime: s.dateTime(),
       endTime: s.dateTime(),
       includeDetailsToHistory: s.optional(s.boolean()),
       details: s.optional(s.string()),
       subject: s.optional(s.string()),
       isPrivate: s.optional(s.boolean()),
-      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachment1ActWebApiTasksApiSchema)),
+      attachment: s.optional(s.lazy(() => actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema)),
     },
     { additionalProperties: s.json() },
   );

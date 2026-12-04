@@ -13,10 +13,13 @@ import {
   type ActWebApiModelsGroupsEmbeddedGroup,
 } from "./act-web-api-models-groups-embedded-group.js";
 import {
-  actWebApiModelsOpportunitiesStage2Schema,
-  type ActWebApiModelsOpportunitiesStage2,
-} from "./act-web-api-models-opportunities-stage2.js";
-import { status1Schema, type Status1 } from "./status1.js";
+  actWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunitySchema,
+  type ActWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunity,
+} from "./act-web-api-models-opportunities-stage-act-web-api-models-opportunities-opportunity.js";
+import {
+  statusActWebApiModelsOpportunitiesOpportunitySchema,
+  type StatusActWebApiModelsOpportunitiesOpportunity,
+} from "./status-act-web-api-models-opportunities-opportunity.js";
 
 /** A contact or company which has been qualified. */
 export type ActWebApiModelsOpportunitiesOpportunity = {
@@ -67,9 +70,9 @@ export type ActWebApiModelsOpportunitiesOpportunity = {
   /** The external source id for the opportunity */
   sourceId?: string;
   /** The stage of the opportunity. */
-  stage?: ActWebApiModelsOpportunitiesStage2;
+  stage?: ActWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunity;
   /** This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). */
-  status?: Status1;
+  status?: StatusActWebApiModelsOpportunitiesOpportunity;
   /** This displays the opportunity status name (Open, Won, Lost, or inactive). */
   statusName?: string;
   /** This readonly property displays the date that the opportunity was imported into the system. */
@@ -88,7 +91,7 @@ export type ActWebApiModelsOpportunitiesOpportunity = {
   relatedEntitiesResolver?: boolean;
   /** The record manager. */
   recordManagerId?: string;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -123,8 +126,10 @@ export const actWebApiModelsOpportunitiesOpportunitySchema: Schema<ActWebApiMode
       reason: s.optional(s.string()),
       source: s.optional(s.string()),
       sourceId: s.optional(s.string()),
-      stage: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStage2Schema)),
-      status: s.optional(s.lazy(() => status1Schema)),
+      stage: s.optional(
+        s.lazy(() => actWebApiModelsOpportunitiesStageActWebApiModelsOpportunitiesOpportunitySchema),
+      ),
+      status: s.optional(s.lazy(() => statusActWebApiModelsOpportunitiesOpportunitySchema)),
       statusName: s.optional(s.string()),
       importDate: s.optional(s.dateTime()),
       totalPerCompany: s.optional(s.float64()),
@@ -134,7 +139,7 @@ export const actWebApiModelsOpportunitiesOpportunitySchema: Schema<ActWebApiMode
       quickbooksInvoiceId: s.optional(s.string()),
       relatedEntitiesResolver: s.optional(s.boolean()),
       recordManagerId: s.optional(s.string()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

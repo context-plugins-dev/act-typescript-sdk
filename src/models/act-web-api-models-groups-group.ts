@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsAddress1ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress1ActWebApiGroupsApi,
-} from "./act-web-api-models-address1-act-web-api-groups-api.js";
+  actWebApiModelsAddressVariantQsmirvSchema,
+  type ActWebApiModelsAddressVariantQsmirv,
+} from "./act-web-api-models-address-variant-qsmirv.js";
 
 /** Represents a group of ACT! entities. */
 export type ActWebApiModelsGroupsGroup = {
@@ -31,10 +31,10 @@ export type ActWebApiModelsGroupsGroup = {
   /** This readonly property displays the date that the opportunity was imported into the system. */
   importDate?: Date;
   /** The group address. */
-  address?: ActWebApiModelsAddress1ActWebApiGroupsApi;
+  address?: ActWebApiModelsAddressVariantQsmirv;
   /** The record manager. */
   recordManagerId?: string;
-  customFields?: Record<string, unknown>;
+  customFields?: Record<string, Record<string, unknown>>;
   created?: Date;
   edited?: Date;
   editedBy?: string;
@@ -56,9 +56,9 @@ export const actWebApiModelsGroupsGroupSchema: Schema<ActWebApiModelsGroupsGroup
       isPrivate: s.optional(s.boolean()),
       acl: s.optional(s.string()),
       importDate: s.optional(s.dateTime()),
-      address: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiGroupsApiSchema)),
+      address: s.optional(s.lazy(() => actWebApiModelsAddressVariantQsmirvSchema)),
       recordManagerId: s.optional(s.string()),
-      customFields: s.optional(s.record(s.string(), s.unknown())),
+      customFields: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
       created: s.optional(s.dateTime()),
       edited: s.optional(s.dateTime()),
       editedBy: s.optional(s.string()),

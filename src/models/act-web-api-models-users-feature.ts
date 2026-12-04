@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsUsersFeatureSet2Schema,
-  type ActWebApiModelsUsersFeatureSet2,
-} from "./act-web-api-models-users-feature-set2.js";
+  actWebApiModelsUsersFeatureSetActWebApiModelsUsersFeatureSchema,
+  type ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeature,
+} from "./act-web-api-models-users-feature-set-act-web-api-models-users-feature.js";
 import { typeActWebApiUsersApiSchema, type TypeActWebApiUsersApi } from "./type-act-web-api-users-api.js";
 
 export type ActWebApiModelsUsersFeature = {
@@ -20,7 +20,7 @@ export type ActWebApiModelsUsersFeature = {
   /** Gets or sets the feature type of the feature. */
   type?: TypeActWebApiUsersApi;
   /** The feature set of which this feature is a part. */
-  category?: ActWebApiModelsUsersFeatureSet2;
+  category?: ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeature;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -34,7 +34,7 @@ export const actWebApiModelsUsersFeatureSchema: Schema<ActWebApiModelsUsersFeatu
       description: s.optional(s.string()),
       isAllowed: s.optional(s.boolean()),
       type: s.optional(s.lazy(() => typeActWebApiUsersApiSchema)),
-      category: s.optional(s.lazy(() => actWebApiModelsUsersFeatureSet2Schema)),
+      category: s.optional(s.lazy(() => actWebApiModelsUsersFeatureSetActWebApiModelsUsersFeatureSchema)),
     },
     { additionalProperties: s.json() },
   );

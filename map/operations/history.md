@@ -124,12 +124,12 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `id` | `path` | `string` | yes |
-| `showFor` | `query` | `ShowFor1` | no |
+| `showFor` | `query` | `ShowForHistoryGetByGroupB093613F` | no |
 | `format` | `query` | `Format` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ShowFor1` | `showFor1Schema` | `src/models/show-for1.ts` |
+| `ShowForHistoryGetByGroupB093613F` | `showForHistoryGetByGroupB093613FSchema` | `src/models/show-for-history-get-by-group-b093613-f.ts` |
 | `Format` | `formatSchema` | `src/models/format.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 
@@ -241,7 +241,7 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -251,7 +251,7 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment1` | `actWebApiModelsAttachmentsAttachment1Schema` | `src/models/act-web-api-models-attachments-attachment1.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema` | `src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 
 ### historyPostE2B6Cabd
@@ -296,7 +296,7 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -306,7 +306,7 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment1` | `actWebApiModelsAttachmentsAttachment1Schema` | `src/models/act-web-api-models-attachments-attachment1.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema` | `src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 
 ### historyPutContactInHistory59F6F097
@@ -374,7 +374,7 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -384,6 +384,6 @@ Accessor: `client.history` · Source: `src/resources/history.ts` · 13 operation
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment1` | `actWebApiModelsAttachmentsAttachment1Schema` | `src/models/act-web-api-models-attachments-attachment1.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema` | `src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 

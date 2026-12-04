@@ -545,7 +545,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `type` | `form` | — | `string` | no |
 | `total` | `form` | — | `number` | no |
 | `isQuickbooksProduct` | `form` | — | `boolean` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -576,11 +576,11 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `description` | `form` | `string` | no |
 | `probability` | `form` | `number` | no |
 | `number` | `form` | `number` | no |
-| `process` | `form` | `ActWebApiModelsOpportunitiesProcess1` | no |
+| `process` | `form` | `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsOpportunitiesProcess1` | `actWebApiModelsOpportunitiesProcess1Schema` | `src/models/act-web-api-models-opportunities-process1.ts` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | `actWebApiModelsOpportunitiesProcessVariantAziqqtSchema` | `src/models/act-web-api-models-opportunities-process-variant-aziqqt.ts` |
 | `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi` | `actWebApiModelsOpportunitiesStageActWebApiOpportunitiesApiSchema` | `src/models/act-web-api-models-opportunities-stage-act-web-api-opportunities-api.ts` |
 
 ### opportunitiesPatchOpportunity254E3997
@@ -622,8 +622,8 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `reason` | `form` | — | `string` | no |
 | `source` | `form` | — | `string` | no |
 | `sourceId` | `form` | — | `string` | no |
-| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStage1` | no |
-| `status` | `form` | — | `Status1` | no |
+| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStageVariantVthvwc` | no |
+| `status` | `form` | — | `StatusOpen` | no |
 | `statusName` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
 | `totalPerCompany` | `form` | — | `number` | no |
@@ -633,7 +633,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `quickbooksInvoiceId` | `form` | — | `string` | no |
 | `relatedEntitiesResolver` | `form` | — | `boolean` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -644,8 +644,8 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
-| `ActWebApiModelsOpportunitiesStage1` | `actWebApiModelsOpportunitiesStage1Schema` | `src/models/act-web-api-models-opportunities-stage1.ts` |
-| `Status1` | `status1Schema` | `src/models/status1.ts` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `actWebApiModelsOpportunitiesStageVariantVthvwcSchema` | `src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts` |
+| `StatusOpen` | `statusOpenSchema` | `src/models/status-open.ts` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `actWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApiSchema` | `src/models/act-web-api-models-opportunities-opportunity-act-web-api-opportunities-api.ts` |
 
 ### opportunitiesPostOpportunityProcess4F592A0C
@@ -664,13 +664,13 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `name` | `form` | `string` | no |
-| `status` | `form` | `Status1ActWebApiOpportunitiesApi` | no |
+| `status` | `form` | `StatusVariantHzilgy` | no |
 | `description` | `form` | `string` | no |
 | `stages` | `form` | `ActWebApiModelsOpportunitiesStageInfo[]` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `Status1ActWebApiOpportunitiesApi` | `status1ActWebApiOpportunitiesApiSchema` | `src/models/status1-act-web-api-opportunities-api.ts` |
+| `StatusVariantHzilgy` | `statusVariantHzilgySchema` | `src/models/status-variant-hzilgy.ts` |
 | `ActWebApiModelsOpportunitiesStageInfo` | `actWebApiModelsOpportunitiesStageInfoSchema` | `src/models/act-web-api-models-opportunities-stage-info.ts` |
 | `ActWebApiModelsOpportunitiesProcessRequest` | `actWebApiModelsOpportunitiesProcessRequestSchema` | `src/models/act-web-api-models-opportunities-process-request.ts` |
 
@@ -705,7 +705,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `type` | `form` | — | `string` | no |
 | `total` | `form` | — | `number` | no |
 | `isQuickbooksProduct` | `form` | — | `boolean` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -778,8 +778,8 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `reason` | `form` | — | `string` | no |
 | `source` | `form` | — | `string` | no |
 | `sourceId` | `form` | — | `string` | no |
-| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStage1` | no |
-| `status` | `form` | — | `Status1` | no |
+| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStageVariantVthvwc` | no |
+| `status` | `form` | — | `StatusOpen` | no |
 | `statusName` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
 | `totalPerCompany` | `form` | — | `number` | no |
@@ -789,7 +789,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `quickbooksInvoiceId` | `form` | — | `string` | no |
 | `relatedEntitiesResolver` | `form` | — | `boolean` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -800,8 +800,8 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
-| `ActWebApiModelsOpportunitiesStage1` | `actWebApiModelsOpportunitiesStage1Schema` | `src/models/act-web-api-models-opportunities-stage1.ts` |
-| `Status1` | `status1Schema` | `src/models/status1.ts` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `actWebApiModelsOpportunitiesStageVariantVthvwcSchema` | `src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts` |
+| `StatusOpen` | `statusOpenSchema` | `src/models/status-open.ts` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `actWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApiSchema` | `src/models/act-web-api-models-opportunities-opportunity-act-web-api-opportunities-api.ts` |
 
 ### opportunitiesPutAssociatedOpportunitiesToCompany9E6C3979
@@ -1026,7 +1026,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `type` | `form` | — | `string` | no |
 | `total` | `form` | — | `number` | no |
 | `isQuickbooksProduct` | `form` | — | `boolean` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -1057,11 +1057,11 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `description` | `form` | `string` | no |
 | `probability` | `form` | `number` | no |
 | `number` | `form` | `number` | no |
-| `process` | `form` | `ActWebApiModelsOpportunitiesProcess1` | no |
+| `process` | `form` | `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsOpportunitiesProcess1` | `actWebApiModelsOpportunitiesProcess1Schema` | `src/models/act-web-api-models-opportunities-process1.ts` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | `actWebApiModelsOpportunitiesProcessVariantAziqqtSchema` | `src/models/act-web-api-models-opportunities-process-variant-aziqqt.ts` |
 | `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi` | `actWebApiModelsOpportunitiesStageActWebApiOpportunitiesApiSchema` | `src/models/act-web-api-models-opportunities-stage-act-web-api-opportunities-api.ts` |
 
 ### opportunitiesPutOpportunityA7A0Ec30
@@ -1103,8 +1103,8 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `reason` | `form` | — | `string` | no |
 | `source` | `form` | — | `string` | no |
 | `sourceId` | `form` | — | `string` | no |
-| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStage1` | no |
-| `status` | `form` | — | `Status1` | no |
+| `stage` | `form` | — | `ActWebApiModelsOpportunitiesStageVariantVthvwc` | no |
+| `status` | `form` | — | `StatusOpen` | no |
 | `statusName` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
 | `totalPerCompany` | `form` | — | `number` | no |
@@ -1114,7 +1114,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `quickbooksInvoiceId` | `form` | — | `string` | no |
 | `relatedEntitiesResolver` | `form` | — | `boolean` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -1125,7 +1125,7 @@ Accessor: `client.opportunities` · Source: `src/resources/opportunities.ts` · 
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
-| `ActWebApiModelsOpportunitiesStage1` | `actWebApiModelsOpportunitiesStage1Schema` | `src/models/act-web-api-models-opportunities-stage1.ts` |
-| `Status1` | `status1Schema` | `src/models/status1.ts` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `actWebApiModelsOpportunitiesStageVariantVthvwcSchema` | `src/models/act-web-api-models-opportunities-stage-variant-vthvwc.ts` |
+| `StatusOpen` | `statusOpenSchema` | `src/models/status-open.ts` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `actWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApiSchema` | `src/models/act-web-api-models-opportunities-opportunity-act-web-api-opportunities-api.ts` |
 

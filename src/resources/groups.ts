@@ -7,9 +7,9 @@ import type { ErrorDecoders } from "../core/response-decoder.js";
 import { uuid } from "../core/uuid.js";
 import * as s from "../core/validation/index.js";
 import {
-  actWebApiModelsAddress1ActWebApiGroupsApiSchema,
-  type ActWebApiModelsAddress1ActWebApiGroupsApi,
-} from "../models/act-web-api-models-address1-act-web-api-groups-api.js";
+  actWebApiModelsAddressVariantQsmirvSchema,
+  type ActWebApiModelsAddressVariantQsmirv,
+} from "../models/act-web-api-models-address-variant-qsmirv.js";
 import {
   actWebApiModelsCompaniesCompanyActWebApiGroupsApiSchema,
   type ActWebApiModelsCompaniesCompanyActWebApiGroupsApi,
@@ -638,13 +638,13 @@ export class Groups {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiGroupsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantQsmirvSchema)),
             },
             { name: "recordManagerID", value: request.recordManagerId, schema: s.optional(s.string()) },
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -918,13 +918,13 @@ export class Groups {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiGroupsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantQsmirvSchema)),
             },
             { name: "recordManagerID", value: request.recordManagerId, schema: s.optional(s.string()) },
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1242,13 +1242,13 @@ export class Groups {
             {
               name: "address",
               value: request.address,
-              schema: s.optional(s.lazy(() => actWebApiModelsAddress1ActWebApiGroupsApiSchema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsAddressVariantQsmirvSchema)),
             },
             { name: "recordManagerID", value: request.recordManagerId, schema: s.optional(s.string()) },
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1569,10 +1569,10 @@ export namespace Groups {
      */
     importDate?: Date;
     /** The group address. */
-    address?: ActWebApiModelsAddress1ActWebApiGroupsApi;
+    address?: ActWebApiModelsAddressVariantQsmirv;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -1721,10 +1721,10 @@ export namespace Groups {
      */
     importDate?: Date;
     /** The group address. */
-    address?: ActWebApiModelsAddress1ActWebApiGroupsApi;
+    address?: ActWebApiModelsAddressVariantQsmirv;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -1921,10 +1921,10 @@ export namespace Groups {
      */
     importDate?: Date;
     /** The group address. */
-    address?: ActWebApiModelsAddress1ActWebApiGroupsApi;
+    address?: ActWebApiModelsAddressVariantQsmirv;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;

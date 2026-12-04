@@ -81,7 +81,7 @@ Accessor: `client.customEntities` · Source: `src/resources/custom-entities.ts` 
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `entityName` | `path` | `string` | yes |
-| `body` | `body` | `Record<string, unknown>` | yes |
+| `body` | `body` | `Record<string, Record<string, unknown>>` | yes |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Accessor: `client.customEntities` · Source: `src/resources/custom-entities.ts` 
 | --- | --- | --- | --- |
 | `entityName` | `path` | `string` | yes |
 | `id` | `path` | `string` | yes |
-| `body` | `body` | `Record<string, unknown>` | yes |
+| `body` | `body` | `Record<string, Record<string, unknown>>` | yes |
 
 | Type | Schema value | Source |
 | --- | --- | --- |

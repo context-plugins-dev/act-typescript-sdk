@@ -39,9 +39,9 @@ import {
   type ActWebApiModelsOpportunitiesProcessRequest,
 } from "../models/act-web-api-models-opportunities-process-request.js";
 import {
-  actWebApiModelsOpportunitiesProcess1Schema,
-  type ActWebApiModelsOpportunitiesProcess1,
-} from "../models/act-web-api-models-opportunities-process1.js";
+  actWebApiModelsOpportunitiesProcessVariantAziqqtSchema,
+  type ActWebApiModelsOpportunitiesProcessVariantAziqqt,
+} from "../models/act-web-api-models-opportunities-process-variant-aziqqt.js";
 import {
   actWebApiModelsOpportunitiesStageActWebApiOpportunitiesApiSchema,
   type ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi,
@@ -51,9 +51,9 @@ import {
   type ActWebApiModelsOpportunitiesStageInfo,
 } from "../models/act-web-api-models-opportunities-stage-info.js";
 import {
-  actWebApiModelsOpportunitiesStage1Schema,
-  type ActWebApiModelsOpportunitiesStage1,
-} from "../models/act-web-api-models-opportunities-stage1.js";
+  actWebApiModelsOpportunitiesStageVariantVthvwcSchema,
+  type ActWebApiModelsOpportunitiesStageVariantVthvwc,
+} from "../models/act-web-api-models-opportunities-stage-variant-vthvwc.js";
 import {
   actWebApiModelsUsersAccessorSchema,
   type ActWebApiModelsUsersAccessor,
@@ -63,11 +63,8 @@ import {
   statusActWebApiGroupsApiSchema,
   type StatusActWebApiGroupsApi,
 } from "../models/status-act-web-api-groups-api.js";
-import {
-  status1ActWebApiOpportunitiesApiSchema,
-  type Status1ActWebApiOpportunitiesApi,
-} from "../models/status1-act-web-api-opportunities-api.js";
-import { status1Schema, type Status1 } from "../models/status1.js";
+import { statusOpenSchema, type StatusOpen } from "../models/status-open.js";
+import { statusVariantHzilgySchema, type StatusVariantHzilgy } from "../models/status-variant-hzilgy.js";
 import { typeSchema, type Type } from "../models/type.js";
 import type { Servers } from "../servers.js";
 
@@ -1256,7 +1253,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1312,7 +1309,7 @@ export class Opportunities {
             {
               name: "process",
               value: request.process,
-              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesProcess1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesProcessVariantAziqqtSchema)),
             },
           ],
         },
@@ -1398,9 +1395,9 @@ export class Opportunities {
             {
               name: "stage",
               value: request.stage,
-              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStage1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStageVariantVthvwcSchema)),
             },
-            { name: "status", value: request.status, schema: s.optional(s.lazy(() => status1Schema)) },
+            { name: "status", value: request.status, schema: s.optional(s.lazy(() => statusOpenSchema)) },
             { name: "statusName", value: request.statusName, schema: s.optional(s.string()) },
             { name: "importDate", value: request.importDate, schema: s.optional(s.dateTime()) },
             { name: "totalPerCompany", value: request.totalPerCompany, schema: s.optional(s.float64()) },
@@ -1421,7 +1418,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1476,7 +1473,7 @@ export class Opportunities {
             {
               name: "status",
               value: request.status,
-              schema: s.optional(s.lazy(() => status1ActWebApiOpportunitiesApiSchema)),
+              schema: s.optional(s.lazy(() => statusVariantHzilgySchema)),
             },
             { name: "description", value: request.description, schema: s.optional(s.string()) },
             {
@@ -1548,7 +1545,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -1684,9 +1681,9 @@ export class Opportunities {
             {
               name: "stage",
               value: request.stage,
-              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStage1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStageVariantVthvwcSchema)),
             },
-            { name: "status", value: request.status, schema: s.optional(s.lazy(() => status1Schema)) },
+            { name: "status", value: request.status, schema: s.optional(s.lazy(() => statusOpenSchema)) },
             { name: "statusName", value: request.statusName, schema: s.optional(s.string()) },
             { name: "importDate", value: request.importDate, schema: s.optional(s.dateTime()) },
             { name: "totalPerCompany", value: request.totalPerCompany, schema: s.optional(s.float64()) },
@@ -1707,7 +1704,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -2187,7 +2184,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -2243,7 +2240,7 @@ export class Opportunities {
             {
               name: "process",
               value: request.process,
-              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesProcess1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesProcessVariantAziqqtSchema)),
             },
           ],
         },
@@ -2329,9 +2326,9 @@ export class Opportunities {
             {
               name: "stage",
               value: request.stage,
-              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStage1Schema)),
+              schema: s.optional(s.lazy(() => actWebApiModelsOpportunitiesStageVariantVthvwcSchema)),
             },
-            { name: "status", value: request.status, schema: s.optional(s.lazy(() => status1Schema)) },
+            { name: "status", value: request.status, schema: s.optional(s.lazy(() => statusOpenSchema)) },
             { name: "statusName", value: request.statusName, schema: s.optional(s.string()) },
             { name: "importDate", value: request.importDate, schema: s.optional(s.dateTime()) },
             { name: "totalPerCompany", value: request.totalPerCompany, schema: s.optional(s.float64()) },
@@ -2352,7 +2349,7 @@ export class Opportunities {
             {
               name: "customFields",
               value: request.customFields,
-              schema: s.optional(s.record(s.string(), s.unknown())),
+              schema: s.optional(s.record(s.string(), s.record(s.string(), s.unknown()))),
             },
             { name: "created", value: request.created, schema: s.optional(s.dateTime()) },
             { name: "edited", value: request.edited, schema: s.optional(s.dateTime()) },
@@ -2921,7 +2918,7 @@ export namespace Opportunities {
     total?: number;
     /** Define is product linked with Quickbooks Product */
     isQuickbooksProduct?: boolean;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -2958,7 +2955,7 @@ export namespace Opportunities {
     /** The order of the stage progresses throw the process lifecycle. */
     number?: number;
     /** Represents the current process for a given opportunity */
-    process?: ActWebApiModelsOpportunitiesProcess1;
+    process?: ActWebApiModelsOpportunitiesProcessVariantAziqqt;
   };
 
   export class OpportunitiesPatchOpportunityStage33Fd1F55Error extends ApiError {
@@ -3027,9 +3024,9 @@ export namespace Opportunities {
     /** The external source id for the opportunity */
     sourceId?: string;
     /** The stage of the opportunity. */
-    stage?: ActWebApiModelsOpportunitiesStage1;
+    stage?: ActWebApiModelsOpportunitiesStageVariantVthvwc;
     /** This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). */
-    status?: Status1;
+    status?: StatusOpen;
     /** This displays the opportunity status name (Open, Won, Lost, or inactive). */
     statusName?: string;
     /**
@@ -3050,7 +3047,7 @@ export namespace Opportunities {
     relatedEntitiesResolver?: boolean;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -3076,7 +3073,7 @@ export namespace Opportunities {
   export type OpportunitiesPostOpportunityProcess4F592A0CRequest = {
     /** The name of the process. */
     name?: string;
-    status?: Status1ActWebApiOpportunitiesApi;
+    status?: StatusVariantHzilgy;
     /** The description of the process. */
     description?: string;
     /** Customized stages for the new process. */
@@ -3132,7 +3129,7 @@ export namespace Opportunities {
     total?: number;
     /** Define is product linked with Quickbooks Product */
     isQuickbooksProduct?: boolean;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -3232,9 +3229,9 @@ export namespace Opportunities {
     /** The external source id for the opportunity */
     sourceId?: string;
     /** The stage of the opportunity. */
-    stage?: ActWebApiModelsOpportunitiesStage1;
+    stage?: ActWebApiModelsOpportunitiesStageVariantVthvwc;
     /** This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). */
-    status?: Status1;
+    status?: StatusOpen;
     /** This displays the opportunity status name (Open, Won, Lost, or inactive). */
     statusName?: string;
     /**
@@ -3255,7 +3252,7 @@ export namespace Opportunities {
     relatedEntitiesResolver?: boolean;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -3512,7 +3509,7 @@ export namespace Opportunities {
     total?: number;
     /** Define is product linked with Quickbooks Product */
     isQuickbooksProduct?: boolean;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;
@@ -3549,7 +3546,7 @@ export namespace Opportunities {
     /** The order of the stage progresses throw the process lifecycle. */
     number?: number;
     /** Represents the current process for a given opportunity */
-    process?: ActWebApiModelsOpportunitiesProcess1;
+    process?: ActWebApiModelsOpportunitiesProcessVariantAziqqt;
   };
 
   export class OpportunitiesPutOpportunityStageC1A3196DError extends ApiError {
@@ -3618,9 +3615,9 @@ export namespace Opportunities {
     /** The external source id for the opportunity */
     sourceId?: string;
     /** The stage of the opportunity. */
-    stage?: ActWebApiModelsOpportunitiesStage1;
+    stage?: ActWebApiModelsOpportunitiesStageVariantVthvwc;
     /** This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive). */
-    status?: Status1;
+    status?: StatusOpen;
     /** This displays the opportunity status name (Open, Won, Lost, or inactive). */
     statusName?: string;
     /**
@@ -3641,7 +3638,7 @@ export namespace Opportunities {
     relatedEntitiesResolver?: boolean;
     /** The record manager. */
     recordManagerId?: string;
-    customFields?: Record<string, unknown>;
+    customFields?: Record<string, Record<string, unknown>>;
     created?: Date;
     edited?: Date;
     editedBy?: string;

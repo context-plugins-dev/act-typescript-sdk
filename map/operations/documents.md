@@ -84,12 +84,12 @@ Accessor: `client.documents` · Source: `src/resources/documents.ts` · 9 operat
 | Field | Channel | Type | Req |
 | --- | --- | --- | --- |
 | `id` | `path` | `string` | yes |
-| `showFor` | `query` | `ShowFor1` | no |
+| `showFor` | `query` | `ShowForDocumentsGetByGroupEe07Fd6E` | no |
 | `format` | `query` | `Format` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ShowFor1` | `showFor1Schema` | `src/models/show-for1.ts` |
+| `ShowForDocumentsGetByGroupEe07Fd6E` | `showForDocumentsGetByGroupEe07Fd6ESchema` | `src/models/show-for-documents-get-by-group-ee07-fd6-e.ts` |
 | `Format` | `formatSchema` | `src/models/format.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 
@@ -200,7 +200,7 @@ Accessor: `client.documents` · Source: `src/resources/documents.ts` · 9 operat
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -210,7 +210,7 @@ Accessor: `client.documents` · Source: `src/resources/documents.ts` · 9 operat
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment1` | `actWebApiModelsAttachmentsAttachment1Schema` | `src/models/act-web-api-models-attachments-attachment1.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema` | `src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 
 ### documentsPut33A1Cd5B
@@ -256,7 +256,7 @@ Accessor: `client.documents` · Source: `src/resources/documents.ts` · 9 operat
 | `contacts` | `form` | — | `ActWebApiModelsContactsEmbeddedContact[]` | no |
 | `groups` | `form` | — | `ActWebApiModelsGroupsEmbeddedGroup[]` | no |
 | `opportunities` | `form` | — | `ActWebApiModelsOpportunitiesEmbeddedOpportunity[]` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment1` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | no |
 
 | Type | Schema value | Source |
 | --- | --- | --- |
@@ -266,6 +266,6 @@ Accessor: `client.documents` · Source: `src/resources/documents.ts` · 9 operat
 | `ActWebApiModelsContactsEmbeddedContact` | `actWebApiModelsContactsEmbeddedContactSchema` | `src/models/act-web-api-models-contacts-embedded-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `actWebApiModelsOpportunitiesEmbeddedOpportunitySchema` | `src/models/act-web-api-models-opportunities-embedded-opportunity.ts` |
-| `ActWebApiModelsAttachmentsAttachment1` | `actWebApiModelsAttachmentsAttachment1Schema` | `src/models/act-web-api-models-attachments-attachment1.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `actWebApiModelsAttachmentsAttachmentVariantCzfkdrSchema` | `src/models/act-web-api-models-attachments-attachment-variant-czfkdr.ts` |
 | `ActWebApiModelsHistoriesHistory` | `actWebApiModelsHistoriesHistorySchema` | `src/models/act-web-api-models-histories-history.ts` |
 

@@ -1,9 +1,9 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
 import {
-  actWebApiModelsUtilitiesDateFormat1Schema,
-  type ActWebApiModelsUtilitiesDateFormat1,
-} from "./act-web-api-models-utilities-date-format1.js";
+  actWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCultureSchema,
+  type ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCulture,
+} from "./act-web-api-models-utilities-date-format-act-web-api-models-utilities-culture.js";
 
 /** Provides information about the current culture. */
 export type ActWebApiModelsUtilitiesCulture = {
@@ -27,7 +27,7 @@ export type ActWebApiModelsUtilitiesCulture = {
    */
   twoLetterIsoLanguageName?: string;
   /** The Culture */
-  dateTimeFormat?: ActWebApiModelsUtilitiesDateFormat1;
+  dateTimeFormat?: ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCulture;
   /** Properties the service sent or accepts beyond those declared. */
   additionalProperties?: Record<string, JsonValue>;
 };
@@ -40,7 +40,9 @@ export const actWebApiModelsUtilitiesCultureSchema: Schema<ActWebApiModelsUtilit
       nativeName: s.optional(s.string()),
       threeLetterIsoLanguageName: s.optional(s.string()),
       twoLetterIsoLanguageName: s.optional(s.string()),
-      dateTimeFormat: s.optional(s.lazy(() => actWebApiModelsUtilitiesDateFormat1Schema)),
+      dateTimeFormat: s.optional(
+        s.lazy(() => actWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCultureSchema),
+      ),
       _keysMap: {
         threeLetterIsoLanguageName: "threeLetterISOLanguageName",
         twoLetterIsoLanguageName: "twoLetterISOLanguageName",

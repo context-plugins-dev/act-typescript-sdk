@@ -300,9 +300,9 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 | `isPrivate` | `form` | — | `boolean` | no |
 | `acl` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
-| `address` | `form` | — | `ActWebApiModelsAddress1ActWebApiGroupsApi` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantQsmirv` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -310,7 +310,7 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `actWebApiModelsAddress1ActWebApiGroupsApiSchema` | `src/models/act-web-api-models-address1-act-web-api-groups-api.ts` |
+| `ActWebApiModelsAddressVariantQsmirv` | `actWebApiModelsAddressVariantQsmirvSchema` | `src/models/act-web-api-models-address-variant-qsmirv.ts` |
 | `ActWebApiModelsGroupsGroup` | `actWebApiModelsGroupsGroupSchema` | `src/models/act-web-api-models-groups-group.ts` |
 
 ### groupsPostDynamicListCriteriaCompanyPreview192Bfb76
@@ -450,9 +450,9 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 | `isPrivate` | `form` | — | `boolean` | no |
 | `acl` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
-| `address` | `form` | — | `ActWebApiModelsAddress1ActWebApiGroupsApi` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantQsmirv` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -460,7 +460,7 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `actWebApiModelsAddress1ActWebApiGroupsApiSchema` | `src/models/act-web-api-models-address1-act-web-api-groups-api.ts` |
+| `ActWebApiModelsAddressVariantQsmirv` | `actWebApiModelsAddressVariantQsmirvSchema` | `src/models/act-web-api-models-address-variant-qsmirv.ts` |
 | `ActWebApiModelsGroupsGroup` | `actWebApiModelsGroupsGroupSchema` | `src/models/act-web-api-models-groups-group.ts` |
 
 ### groupsPutAssociatedGroupsToContactA219Addd
@@ -625,9 +625,9 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 | `isPrivate` | `form` | — | `boolean` | no |
 | `acl` | `form` | — | `string` | no |
 | `importDate` | `form` | — | `Date` (date-time) | no |
-| `address` | `form` | — | `ActWebApiModelsAddress1ActWebApiGroupsApi` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantQsmirv` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -635,6 +635,6 @@ Accessor: `client.groups` · Source: `src/resources/groups.ts` · 29 operations 
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `actWebApiModelsAddress1ActWebApiGroupsApiSchema` | `src/models/act-web-api-models-address1-act-web-api-groups-api.ts` |
+| `ActWebApiModelsAddressVariantQsmirv` | `actWebApiModelsAddressVariantQsmirvSchema` | `src/models/act-web-api-models-address-variant-qsmirv.ts` |
 | `ActWebApiModelsGroupsGroup` | `actWebApiModelsGroupsGroupSchema` | `src/models/act-web-api-models-groups-group.ts` |
 

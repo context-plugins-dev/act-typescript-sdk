@@ -1,7 +1,13 @@
 import * as s from "../core/validation/index.js";
 import type { JsonValue, Schema } from "../core/validation/schema.js";
-import { monitor1Schema, type Monitor1 } from "./monitor1.js";
-import { triggerEvent1Schema, type TriggerEvent1 } from "./trigger-event1.js";
+import {
+  monitorActWebApiModelsWebHooksRegistrationViewModelSchema,
+  type MonitorActWebApiModelsWebHooksRegistrationViewModel,
+} from "./monitor-act-web-api-models-web-hooks-registration-view-model.js";
+import {
+  triggerEventActWebApiModelsWebHooksRegistrationViewModelSchema,
+  type TriggerEventActWebApiModelsWebHooksRegistrationViewModel,
+} from "./trigger-event-act-web-api-models-web-hooks-registration-view-model.js";
 
 /** Provides information about the registered webhook. */
 export type ActWebApiModelsWebHooksRegistrationViewModel = {
@@ -10,9 +16,9 @@ export type ActWebApiModelsWebHooksRegistrationViewModel = {
   /** Gets the name of the webhook. */
   name?: string;
   /** The entity that the webhook will monitor and raise events for. */
-  monitor?: Monitor1;
+  monitor?: MonitorActWebApiModelsWebHooksRegistrationViewModel;
   /** The action that will trigger the webhook. */
-  triggerEvent?: TriggerEvent1;
+  triggerEvent?: TriggerEventActWebApiModelsWebHooksRegistrationViewModel;
   /** The entity name that the webhook will monitor and raise events for. */
   monitorName?: string;
   /**
@@ -59,8 +65,8 @@ export const actWebApiModelsWebHooksRegistrationViewModelSchema: Schema<ActWebAp
     {
       id: s.optional(s.string()),
       name: s.optional(s.string()),
-      monitor: s.optional(s.lazy(() => monitor1Schema)),
-      triggerEvent: s.optional(s.lazy(() => triggerEvent1Schema)),
+      monitor: s.optional(s.lazy(() => monitorActWebApiModelsWebHooksRegistrationViewModelSchema)),
+      triggerEvent: s.optional(s.lazy(() => triggerEventActWebApiModelsWebHooksRegistrationViewModelSchema)),
       monitorName: s.optional(s.string()),
       queryOption: s.optional(s.string()),
       userId: s.optional(s.string()),

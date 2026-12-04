@@ -282,8 +282,8 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `companyId` | `path` | — | `string` | yes |
 | `id` | `form` | — | `string` | no |
 | `name` | `form` | — | `string` | no |
-| `address` | `form` | — | `ActWebApiModelsAddress2` | no |
-| `billingAddress` | `form` | — | `ActWebApiModelsAddress3` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantSuwimi` | no |
+| `billingAddress` | `form` | — | `ActWebApiModelsAddressVariantWxdvxv` | no |
 | `description` | `form` | — | `string` | no |
 | `division` | `form` | — | `string` | no |
 | `fax` | `form` | — | `string` | no |
@@ -303,7 +303,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `referredBy` | `form` | — | `string` | no |
 | `region` | `form` | — | `string` | no |
 | `revenue` | `form` | — | `number` | no |
-| `shippingAddress` | `form` | — | `ActWebApiModelsAddress4` | no |
+| `shippingAddress` | `form` | — | `ActWebApiModelsAddressVariantUbgfaa` | no |
 | `sicCode` | `form` | — | `string` | no |
 | `territory` | `form` | — | `string` | no |
 | `tickerSymbol` | `form` | — | `string` | no |
@@ -311,7 +311,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `tollFreeExtension` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -319,9 +319,9 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress2` | `actWebApiModelsAddress2Schema` | `src/models/act-web-api-models-address2.ts` |
-| `ActWebApiModelsAddress3` | `actWebApiModelsAddress3Schema` | `src/models/act-web-api-models-address3.ts` |
-| `ActWebApiModelsAddress4` | `actWebApiModelsAddress4Schema` | `src/models/act-web-api-models-address4.ts` |
+| `ActWebApiModelsAddressVariantSuwimi` | `actWebApiModelsAddressVariantSuwimiSchema` | `src/models/act-web-api-models-address-variant-suwimi.ts` |
+| `ActWebApiModelsAddressVariantWxdvxv` | `actWebApiModelsAddressVariantWxdvxvSchema` | `src/models/act-web-api-models-address-variant-wxdvxv.ts` |
+| `ActWebApiModelsAddressVariantUbgfaa` | `actWebApiModelsAddressVariantUbgfaaSchema` | `src/models/act-web-api-models-address-variant-ubgfaa.ts` |
 | `ActWebApiModelsCompaniesCompany` | `actWebApiModelsCompaniesCompanySchema` | `src/models/act-web-api-models-companies-company.ts` |
 
 ### companiesPostCompany6941Acd1
@@ -341,8 +341,8 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | --- | --- | --- | --- | --- |
 | `id` | `form` | — | `string` | no |
 | `name` | `form` | — | `string` | no |
-| `address` | `form` | — | `ActWebApiModelsAddress2` | no |
-| `billingAddress` | `form` | — | `ActWebApiModelsAddress3` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantSuwimi` | no |
+| `billingAddress` | `form` | — | `ActWebApiModelsAddressVariantWxdvxv` | no |
 | `description` | `form` | — | `string` | no |
 | `division` | `form` | — | `string` | no |
 | `fax` | `form` | — | `string` | no |
@@ -362,7 +362,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `referredBy` | `form` | — | `string` | no |
 | `region` | `form` | — | `string` | no |
 | `revenue` | `form` | — | `number` | no |
-| `shippingAddress` | `form` | — | `ActWebApiModelsAddress4` | no |
+| `shippingAddress` | `form` | — | `ActWebApiModelsAddressVariantUbgfaa` | no |
 | `sicCode` | `form` | — | `string` | no |
 | `territory` | `form` | — | `string` | no |
 | `tickerSymbol` | `form` | — | `string` | no |
@@ -370,7 +370,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `tollFreeExtension` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -378,9 +378,9 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress2` | `actWebApiModelsAddress2Schema` | `src/models/act-web-api-models-address2.ts` |
-| `ActWebApiModelsAddress3` | `actWebApiModelsAddress3Schema` | `src/models/act-web-api-models-address3.ts` |
-| `ActWebApiModelsAddress4` | `actWebApiModelsAddress4Schema` | `src/models/act-web-api-models-address4.ts` |
+| `ActWebApiModelsAddressVariantSuwimi` | `actWebApiModelsAddressVariantSuwimiSchema` | `src/models/act-web-api-models-address-variant-suwimi.ts` |
+| `ActWebApiModelsAddressVariantWxdvxv` | `actWebApiModelsAddressVariantWxdvxvSchema` | `src/models/act-web-api-models-address-variant-wxdvxv.ts` |
+| `ActWebApiModelsAddressVariantUbgfaa` | `actWebApiModelsAddressVariantUbgfaaSchema` | `src/models/act-web-api-models-address-variant-ubgfaa.ts` |
 | `ActWebApiModelsCompaniesCompany` | `actWebApiModelsCompaniesCompanySchema` | `src/models/act-web-api-models-companies-company.ts` |
 
 ### companiesPutAssociatedCompaniesToContact49B35Db0
@@ -539,8 +539,8 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `companyId` | `path` | — | `string` | yes |
 | `id` | `form` | — | `string` | no |
 | `name` | `form` | — | `string` | no |
-| `address` | `form` | — | `ActWebApiModelsAddress2` | no |
-| `billingAddress` | `form` | — | `ActWebApiModelsAddress3` | no |
+| `address` | `form` | — | `ActWebApiModelsAddressVariantSuwimi` | no |
+| `billingAddress` | `form` | — | `ActWebApiModelsAddressVariantWxdvxv` | no |
 | `description` | `form` | — | `string` | no |
 | `division` | `form` | — | `string` | no |
 | `fax` | `form` | — | `string` | no |
@@ -560,7 +560,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `referredBy` | `form` | — | `string` | no |
 | `region` | `form` | — | `string` | no |
 | `revenue` | `form` | — | `number` | no |
-| `shippingAddress` | `form` | — | `ActWebApiModelsAddress4` | no |
+| `shippingAddress` | `form` | — | `ActWebApiModelsAddressVariantUbgfaa` | no |
 | `sicCode` | `form` | — | `string` | no |
 | `territory` | `form` | — | `string` | no |
 | `tickerSymbol` | `form` | — | `string` | no |
@@ -568,7 +568,7 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 | `tollFreeExtension` | `form` | — | `string` | no |
 | `website` | `form` | — | `string` | no |
 | `recordManagerId` | `form` | `recordManagerID` | `string` | no |
-| `customFields` | `form` | — | `Record<string, unknown>` | no |
+| `customFields` | `form` | — | `Record<string, Record<string, unknown>>` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `editedBy` | `form` | — | `string` | no |
@@ -576,8 +576,8 @@ Accessor: `client.companies` · Source: `src/resources/companies.ts` · 23 opera
 
 | Type | Schema value | Source |
 | --- | --- | --- |
-| `ActWebApiModelsAddress2` | `actWebApiModelsAddress2Schema` | `src/models/act-web-api-models-address2.ts` |
-| `ActWebApiModelsAddress3` | `actWebApiModelsAddress3Schema` | `src/models/act-web-api-models-address3.ts` |
-| `ActWebApiModelsAddress4` | `actWebApiModelsAddress4Schema` | `src/models/act-web-api-models-address4.ts` |
+| `ActWebApiModelsAddressVariantSuwimi` | `actWebApiModelsAddressVariantSuwimiSchema` | `src/models/act-web-api-models-address-variant-suwimi.ts` |
+| `ActWebApiModelsAddressVariantWxdvxv` | `actWebApiModelsAddressVariantWxdvxvSchema` | `src/models/act-web-api-models-address-variant-wxdvxv.ts` |
+| `ActWebApiModelsAddressVariantUbgfaa` | `actWebApiModelsAddressVariantUbgfaaSchema` | `src/models/act-web-api-models-address-variant-ubgfaa.ts` |
 | `ActWebApiModelsCompaniesCompany` | `actWebApiModelsCompaniesCompanySchema` | `src/models/act-web-api-models-companies-company.ts` |
 

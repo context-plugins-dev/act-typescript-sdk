@@ -111,11 +111,11 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -134,8 +134,8 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
@@ -181,11 +181,11 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | `activityPriorityName` | `form` | `string` | no |
 | `activityTypeId` | `form` | `number` | no |
 | `activityTypeName` | `form` | `string` | no |
-| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | `string` | no |
 | `details` | `form` | `string` | no |
 | `subject` | `form` | `string` | no |
-| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | `Date` (date-time) | no |
 | `edited` | `form` | `Date` (date-time) | no |
 | `scheduledById` | `form` | `string` | no |
@@ -204,8 +204,8 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |
@@ -252,11 +252,11 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | `activityPriorityName` | `form` | — | `string` | no |
 | `activityTypeId` | `form` | — | `number` | no |
 | `activityTypeName` | `form` | — | `string` | no |
-| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachment2` | no |
+| `attachment` | `form` | — | `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | no |
 | `bannerColor` | `form` | — | `string` | no |
 | `details` | `form` | — | `string` | no |
 | `subject` | `form` | — | `string` | no |
-| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpec2` | no |
+| `recurSpec` | `form` | — | `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | no |
 | `created` | `form` | — | `Date` (date-time) | no |
 | `edited` | `form` | — | `Date` (date-time) | no |
 | `scheduledById` | `form` | — | `string` | no |
@@ -275,8 +275,8 @@ Accessor: `client.activitySeries` · Source: `src/resources/activity-series.ts` 
 | Type | Schema value | Source |
 | --- | --- | --- |
 | `Format` | `formatSchema` | `src/models/format.ts` |
-| `ActWebApiModelsAttachmentsAttachment2` | `actWebApiModelsAttachmentsAttachment2Schema` | `src/models/act-web-api-models-attachments-attachment2.ts` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `actWebApiModelsActivitiesRecurSpec2Schema` | `src/models/act-web-api-models-activities-recur-spec2.ts` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `actWebApiModelsAttachmentsAttachmentVariantEvjgvaSchema` | `src/models/act-web-api-models-attachments-attachment-variant-evjgva.ts` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `actWebApiModelsActivitiesRecurSpecVariantVdwzqeSchema` | `src/models/act-web-api-models-activities-recur-spec-variant-vdwzqe.ts` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `actWebApiModelsCompaniesEmbeddedCompanySchema` | `src/models/act-web-api-models-companies-embedded-company.ts` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `actWebApiModelsActivitiesEmbededActivityContactSchema` | `src/models/act-web-api-models-activities-embeded-activity-contact.ts` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `actWebApiModelsGroupsEmbeddedGroupSchema` | `src/models/act-web-api-models-groups-embedded-group.ts` |

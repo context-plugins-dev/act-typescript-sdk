@@ -4,16 +4,13 @@ import {
   actWebApiModelsOpportunitiesStageInfoSchema,
   type ActWebApiModelsOpportunitiesStageInfo,
 } from "./act-web-api-models-opportunities-stage-info.js";
-import {
-  status1ActWebApiOpportunitiesApiSchema,
-  type Status1ActWebApiOpportunitiesApi,
-} from "./status1-act-web-api-opportunities-api.js";
+import { statusVariantHzilgySchema, type StatusVariantHzilgy } from "./status-variant-hzilgy.js";
 
 /** The current process for a given opportunity. */
 export type ActWebApiModelsOpportunitiesProcessRequest = {
   /** The name of the process. */
   name?: string;
-  status?: Status1ActWebApiOpportunitiesApi;
+  status?: StatusVariantHzilgy;
   /** The description of the process. */
   description?: string;
   /** Customized stages for the new process. */
@@ -26,7 +23,7 @@ export const actWebApiModelsOpportunitiesProcessRequestSchema: Schema<ActWebApiM
   s.object<ActWebApiModelsOpportunitiesProcessRequest>(
     {
       name: s.optional(s.string()),
-      status: s.optional(s.lazy(() => status1ActWebApiOpportunitiesApiSchema)),
+      status: s.optional(s.lazy(() => statusVariantHzilgySchema)),
       description: s.optional(s.string()),
       stages: s.optional(s.array(s.lazy(() => actWebApiModelsOpportunitiesStageInfoSchema))),
     },
